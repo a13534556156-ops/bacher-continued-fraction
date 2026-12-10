@@ -1,0 +1,10 @@
+name = "bacher14"
+defaultTargets = ["Bacher14"]
+
+[[lean_lib]]
+name = "Bacher14"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "c44e0c8ee63ca166450922a373c7409c5d26b00b"
