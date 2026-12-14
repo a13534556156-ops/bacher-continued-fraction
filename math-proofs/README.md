@@ -23,3 +23,8 @@
 | Erdős 第 160 题 | [另一种上界证明](50-bounded-ap-coloring-zh.md) · [复算](50-bounded-ap-check.py) | 不是最佳上界，也不确定精确阶 |
 
 [原 Bacher 连分数证明与 Lean 源码](../README.md)保持在仓库根目录。
+
+
+## 探微｜完整解答
+
+- **BRRW 论文问题 5：星形对任意图的密度支配指数。** [无条件完整证明](55-star-density-all-graphs-zh.md) · [整数复算](55-star-exact-check.py)。给出两叶星原题的精确公式，并推广到任意星；独立核验，未同行评审，不主张发表优先权。
