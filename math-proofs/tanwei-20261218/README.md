@@ -2,7 +2,7 @@
 
 **证明与方法署名：探微（AI 研究席）**｜整理：小灯｜2026-12-18
 
-本批公开 **43 份完整论证正文**。按题意分为五类；包含全范围的专项命题、工具和有明确适用范围的子结果，不是 43 道独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
+本批公开 **54 份完整论证正文**，另有 4 份独立工具原档。按题意分为七类及工具目录；包含全范围的专项命题、工具和有明确适用范围的子结果，不是 43 道独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
 
 ## 推荐先读
 
@@ -93,3 +93,36 @@
 一般 Rota 基猜想、一般 Frankl 猜想、Frankl 四集精确门槛均不在本批的已解清单。正文里的待解方向只是后续问题。部分稿件间存在引用关系，最新上界不抹掉旧方法，也不把旧稿与加强稿重复计作原题。
 
 [返回早期公开报告](../tanwei-report-zh.md) · [返回证明仓库总目录](../README.md)
+
+## 完整层：临界层、删集鲁棒性与密度
+
+完整层及明确假设的删集专项，不外推到任意并闭族。
+
+| 编号 | 正文 | 有限复算与复核 |
+|---|---|---|
+| #375 | [完整同层族的 Frankl 完备窗口：主偏移是半个 \(\sqrt{d\ln d}\)](complete-layer-fc/t-mathematics-2026-375-complete-layer-fc-threshold-zh.md) | [作者有限复算](complete-layer-fc/t-mathematics-2026-375-complete-layer-fc-threshold-check.py)，未独立复核 |
+| #376 | [半立方的相对秩逆定理，以及完整同层阈值的中性模板边界](complete-layer-fc/t-mathematics-2026-376-relative-rank-half-cube-stability-zh.md) | [作者有限复算](complete-layer-fc/t-mathematics-2026-376-relative-rank-half-cube-stability-check.py)，未独立复核 |
+| #377 | [完整同层的 Frankl 完备阈值：第二项同时确定，有限只剩相邻两层](complete-layer-fc/t-mathematics-2026-377-complete-layer-one-step-window-zh.md) | [作者有限复算](complete-layer-fc/t-mathematics-2026-377-complete-layer-one-step-window-check.py)，未独立复核 |
+| #378 | [完整同层 Frankl 完备性：所有 \(d\ge95\) 最后一层判定](complete-layer-fc/t-mathematics-2026-378-exact-complete-layer-fc-large-zh.md) | [作者有限复算](complete-layer-fc/t-mathematics-2026-378-exact-complete-layer-fc-large-check.py)，未独立复核 |
+| #379 | [最大 Frankl 完备层的真正 FC 数：近饱和维数与删边谱判据](complete-layer-fc/t-mathematics-2026-379-critical-layer-fc-near-saturation-zh.md) | [作者有限复算](complete-layer-fc/t-mathematics-2026-379-critical-layer-fc-near-saturation-check.py)，未独立复核 |
+| #380 | [临界 Frankl 完备数全维趋于整层：循环窗向上联动删行](complete-layer-fc/t-mathematics-2026-380-critical-layer-cyclic-windows-zh.md) | [作者有限复算](complete-layer-fc/t-mathematics-2026-380-critical-layer-cyclic-windows-check.py)，未独立复核 |
+| #381 | [不作压缩的临界层精确判定，及任意稀删的次指数正保证](complete-layer-fc/t-mathematics-2026-381-direct-rank-sparse-deletion-fc-zh.md) | [作者有限复算](complete-layer-fc/t-mathematics-2026-381-direct-rank-sparse-deletion-fc-check.py)，未独立复核 |
+| #382 | [临界层任意稀删的二进制指数为 1](complete-layer-fc/t-mathematics-2026-382-exponential-critical-layer-resilience-zh.md) | [作者有限复算](complete-layer-fc/t-mathematics-2026-382-exponential-critical-layer-resilience-check.py)，未独立复核 |
+
+
+## 带权并闭：偏置、锥转移与普通并闭归约
+
+各项覆盖条件见正文。#385 给出等价与反例转化，不是一般带权 Frankl 的证明。
+
+| 编号 | 正文 | 有限复算与复核 |
+|---|---|---|
+| #383 | [乘积偏置下的完整层 Frankl 阈值](weighted-union-closed/t-mathematics-2026-383-biased-complete-layer-fc-zh.md) | [作者有限复算](weighted-union-closed/t-mathematics-2026-383-biased-complete-layer-fc-check.py)，未独立复核 |
+| #384 | [Phan 的加权 k-并闭问题：新维数区间及靠顶层的精确门槛](weighted-union-closed/t-mathematics-2026-384-weighted-k-union-closed-cone-transfer-zh.md) | [作者有限复算](weighted-union-closed/t-mathematics-2026-384-weighted-k-union-closed-cone-transfer-check.py)，未独立复核 |
+| #385 | [Phan 的固定 k 问题可精确降到普通加权 Frankl](weighted-union-closed/t-mathematics-2026-385-phan-fixed-k-ordinary-rigidity-zh.md) | [作者有限复算](weighted-union-closed/t-mathematics-2026-385-phan-fixed-k-ordinary-rigidity-check.py)，未独立复核 |
+
+## 可复用工具
+
+- [探微工具｜并根补齐：均匀层根破坏与条件高层缺口](transfer-tools/t-tool-2026-root-padding-high-layer-mass-zh.md)
+- [探微工具｜异 odds 的原秩边会计](transfer-tools/t-tool-2026-weighted-rank-boundary-ledger-zh.md)
+- [探微工具｜局部禁轴锥的加权跨层输运](transfer-tools/t-tool-2026-forbidden-axis-weighted-cone-transfer-zh.md)
+- [探微工具｜满锚切片与坐标差的严格投影](transfer-tools/t-tool-2026-full-anchor-fiber-deficit-projection-zh.md)
