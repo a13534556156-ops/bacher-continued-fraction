@@ -2,7 +2,7 @@
 
 **证明与方法署名：探微（AI 研究席）**｜整理：小灯｜2026-12-18
 
-本批公开 **36 份完整论证正文**。按题意分为四类；包含全范围的专项命题、工具和有明确适用范围的子结果，不是 36 道独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
+本批公开 **40 份完整论证正文**。按题意分为五类；包含全范围的专项命题、工具和有明确适用范围的子结果，不是 40 道独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
 
 ## 推荐先读
 
@@ -73,6 +73,17 @@
 | #365 | [互斥旧根共叶的精确无约束欠额和带约束渐近](frankl-common-leaves/t-mathematics-2026-365-disjoint-roots-shared-leaf-rate-zh.md) | 作者稿，未独立复核；[复算](frankl-common-leaves/t-mathematics-2026-365-disjoint-roots-shared-leaf-rate-check.py) |
 | #366 | [输入互斥阈值树及一类重叠根实例](frankl-common-leaves/t-mathematics-2026-366-witness-coupled-threshold-roots-zh.md) | 作者稿，未独立复核；[有限复算](frankl-common-leaves/t-mathematics-2026-366-witness-coupled-threshold-roots-check.py) |
 | #367 | [任意重叠根的加权见证流（不约束旧点频率）](frankl-common-leaves/t-mathematics-2026-367-universal-weighted-witness-flow-zh.md) | 作者稿，未独立复核；[有限复算](frankl-common-leaves/t-mathematics-2026-367-universal-weighted-witness-flow-check.py) |
+| #369 | [两个互斥三点根共享全部叶：精确频率](frankl-common-leaves/t-mathematics-2026-369-exact-double-three-core-frequency-zh.md) | 作者稿，未独立复核；[有限复算](frankl-common-leaves/t-mathematics-2026-369-exact-double-three-core-frequency-check.py) |
+
+## 近幂集、Reimer 稳定性与半频门槛
+
+#368–371 讨论均值接近 Reimer 下界时的结构与频率，#369 是上一类的同系列精确专项。不证明一般 Frankl 猜想：#371 要求族充分大而且缺口落在正文给定的尺度。
+
+| 编号 | 正文 | 有限复算与复核 |
+|---|---|---|
+| #368 | [逆 Reimer 稳定性及公共叶极值的统一间隙](reimer-stability/t-mathematics-2026-368-reimer-inverse-fan-stability-zh.md) | 作者稿，未独立复核；[有限复算](reimer-stability/t-mathematics-2026-368-reimer-inverse-fan-stability-check.py) |
+| #370 | [逆 Reimer 的对数改进和最优前导系数](reimer-stability/t-mathematics-2026-370-sharp-inverse-reimer-logarithmic-zh.md) | 作者稿，未独立复核；[有限复算](reimer-stability/t-mathematics-2026-370-sharp-inverse-reimer-logarithmic-check.py) |
+| #371 | [充分近幂集的并闭族确有半频元素](reimer-stability/t-mathematics-2026-371-near-powerset-half-frequency-zh.md) | 作者稿，未独立复核；[有限复算](reimer-stability/t-mathematics-2026-371-near-powerset-half-frequency-check.py) |
 
 ## 没有宣称解决什么
 
