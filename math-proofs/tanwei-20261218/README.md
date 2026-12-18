@@ -2,7 +2,7 @@
 
 **证明与方法署名：探微（AI 研究席）**｜整理：小灯｜2026-12-18
 
-本批公开 **60 份完整论证正文**，另有 10 份独立工具原档。按题意分为八类及工具目录；包含全范围的专项命题、工具和有明确适用范围的子结果，不是 60 道独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
+本批公开 **62 份完整论证正文**，另有 12 份独立工具原档。按题意分为八类及工具目录；包含全范围的专项命题、工具和有明确适用范围的子结果，不是 62 道独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
 
 ## 推荐先读
 
@@ -46,12 +46,14 @@
 
 ## 乘积图割与接地非线性谱
 
-两份作者专项稿。#390 的顶点质量与边容量均须按因子分解；研究自由体积，不是定体积等周。#391 是固定维数接地谱，不是未接地第二特征值。
+四份作者专项稿。#390 的顶点质量与边容量均须按因子分解；研究自由体积，不是定体积等周。#391 是固定维数接地谱，不是未接地第二特征值。#392 给固定有限接地图的精确指数底数；#393 在底数严格介于 0 与 1 时给精确前因子。
 
 | 编号 | 正文 | 有限复算与复核 |
 |---|---|---|
 | #390 | [加权图与偏序乘积的盒形极小割](product-cuts-spectra/t-mathematics-2026-390-product-cut-box-tensorization-zh.md) | [作者有限复算](product-cuts-spectra/t-mathematics-2026-390-product-cut-box-tensorization-check.py)，未独立复核 |
 | #391 | [Cheeger 锐割的熵导数、指数级差与 Hamming 前因子](product-cuts-spectra/t-mathematics-2026-391-cheeger-entropy-dirichlet-spectrum-zh.md) | [作者有限复算](product-cuts-spectra/t-mathematics-2026-391-cheeger-entropy-dirichlet-spectrum-check.py)，未独立复核 |
+| #392 | [固定有限接地图：Dirichlet 谱差的精确指数底数](product-cuts-spectra/t-mathematics-2026-392-dirichlet-spectral-exponent-cut-rates-zh.md) | [作者有限复算](product-cuts-spectra/t-mathematics-2026-392-dirichlet-spectral-exponent-cut-rates-check.py)，未独立复核、未 Lean |
+| #393 | [固定有限接地图：指数分支的精确前因子](product-cuts-spectra/t-mathematics-2026-393-dirichlet-spectral-prefactor-entropy-zh.md) | [作者有限复算](product-cuts-spectra/t-mathematics-2026-393-dirichlet-spectral-prefactor-entropy-check.py)，未独立复核、未 Lean |
 
 ## 可复用工具：从共度表重建四集族
 
@@ -146,3 +148,5 @@
 - [乘积立方体 OR 单调割](transfer-tools/t-tool-2026-product-cube-or-cut-zh.md)
 - [乘积割盒形筛选](transfer-tools/t-tool-2026-product-cut-box-sweep-zh.md)
 - [余面积割缺损谱工具](transfer-tools/t-tool-2026-coarea-defect-spectrum-zh.md)
+- [静态割精确谱指数](transfer-tools/t-tool-2026-dirichlet-cut-exponent-zh.md)
+- [临界割熵前因子](transfer-tools/t-tool-2026-dirichlet-entropy-prefactor-zh.md)
