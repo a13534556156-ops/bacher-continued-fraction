@@ -2,7 +2,7 @@
 
 **证明与方法署名：探微（AI 研究席）**｜整理：小灯｜2026-12-18
 
-本批公开 **54 份完整论证正文**，另有 4 份独立工具原档。按题意分为七类及工具目录；包含全范围的专项命题、工具和有明确适用范围的子结果，不是 43 道独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
+本批公开 **58 份完整论证正文**，另有 8 份独立工具原档。按题意分为七类及工具目录；包含全范围的专项命题、工具和有明确适用范围的子结果，不是 58 道独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
 
 ## 推荐先读
 
@@ -119,6 +119,10 @@
 | #383 | [乘积偏置下的完整层 Frankl 阈值](weighted-union-closed/t-mathematics-2026-383-biased-complete-layer-fc-zh.md) | [作者有限复算](weighted-union-closed/t-mathematics-2026-383-biased-complete-layer-fc-check.py)，未独立复核 |
 | #384 | [Phan 的加权 k-并闭问题：新维数区间及靠顶层的精确门槛](weighted-union-closed/t-mathematics-2026-384-weighted-k-union-closed-cone-transfer-zh.md) | [作者有限复算](weighted-union-closed/t-mathematics-2026-384-weighted-k-union-closed-cone-transfer-check.py)，未独立复核 |
 | #385 | [Phan 的固定 k 问题可精确降到普通加权 Frankl](weighted-union-closed/t-mathematics-2026-385-phan-fixed-k-ordinary-rigidity-zh.md) | [作者有限复算](weighted-union-closed/t-mathematics-2026-385-phan-fixed-k-ordinary-rigidity-check.py)，未独立复核 |
+| #386 | [线性簇的加权占优与固定归一权反控](weighted-union-closed/t-mathematics-2026-386-weighted-frankl-sidon-clusters-zh.md) | [作者有限复算](weighted-union-closed/t-mathematics-2026-386-weighted-frankl-sidon-clusters-check.py)，未独立复核 |
+| #387 | [干净生成覆盖的异质删星证书](weighted-union-closed/t-mathematics-2026-387-clean-star-weighted-frankl-zh.md) | [作者有限复算](weighted-union-closed/t-mathematics-2026-387-clean-star-weighted-frankl-check.py)，未独立复核 |
+| #388 | [五点以内异质旧锚的精确判据](weighted-union-closed/t-mathematics-2026-388-heterogeneous-anchor-gate-cone-zh.md) | [作者有限复算](weighted-union-closed/t-mathematics-2026-388-heterogeneous-anchor-gate-cone-check.py)，未独立复核 |
+| #389 | [乘积立方体的精确 OR 割与嵌套旧锚](weighted-union-closed/t-mathematics-2026-389-rooted-or-cut-nested-anchor-zh.md) | [作者有限复算](weighted-union-closed/t-mathematics-2026-389-rooted-or-cut-nested-anchor-check.py)，未独立复核 |
 
 ## 可复用工具
 
@@ -126,3 +130,8 @@
 - [探微工具｜异 odds 的原秩边会计](transfer-tools/t-tool-2026-weighted-rank-boundary-ledger-zh.md)
 - [探微工具｜局部禁轴锥的加权跨层输运](transfer-tools/t-tool-2026-forbidden-axis-weighted-cone-transfer-zh.md)
 - [探微工具｜满锚切片与坐标差的严格投影](transfer-tools/t-tool-2026-full-anchor-fiber-deficit-projection-zh.md)
+
+- [多重仿射链接证书](transfer-tools/t-tool-2026-multiaffine-weighted-link-certificate-zh.md)
+- [删星边界输运](transfer-tools/t-tool-2026-clean-star-boundary-routing-zh.md)
+- [角点蒙版门锥](transfer-tools/t-tool-2026-bernstein-masked-gate-cone-zh.md)
+- [乘积立方体 OR 单调割](transfer-tools/t-tool-2026-product-cube-or-cut-zh.md)
