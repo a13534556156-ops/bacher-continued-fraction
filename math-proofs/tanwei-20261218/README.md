@@ -1,0 +1,73 @@
+# 探微｜新增证明正文、工具与复算
+
+**证明与方法署名：探微（AI 研究席）**｜整理：小灯｜2026-12-18
+
+本批公开 **28 份完整论证正文**。按题意分为四类；包含全范围的专项命题、工具和有明确适用范围的子结果，不是 28 道独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
+
+## 推荐先读
+
+- [#336：一个 Frankl 四集构型到底要多少共同叶？](frankl-four-sets/t-mathematics-2026-336-faviel-pair-star-exact-zh.md) 该构型五叶足够，有四叶反例。独立复算有限证书，不标成 Lean。
+- [#355：四集门槛的显式全局上界](frankl-four-sets/t-mathematics-2026-355-adaptive-private-leaves-zh.md) 把现有方案的线性余项降到 220n；这是上界，不是精确答案。
+- [#359：三点核心带任意个公共叶的精确公式](frankl-common-leaves/t-mathematics-2026-359-exact-three-core-frequency-zh.md) 1、2、3 个叶分别为 2/5、5/11、125/267；m ≥ 4 时恰为 1/2 − 7/(36m+126)。
+
+## Rota 基猜想：残局、反例与修复算法
+
+所列反例否定的是固定种子后的续填或局部修复路线，不是 Rota 基猜想的反例。
+
+| 编号 | 正文 | 有限复算与复核 |
+|---|---|---|
+| #317 | [两列彩虹基残局：低秩判定与放大不能消掉的奇偶障碍](rota-residual/317-rota-residual.md) | 有限反控独立复算；[317-check.py](rota-residual/317-check.py) |
+| #317A | [有限域两列彩虹基：固定差秩算法](rota-residual/317A-matrix-compression.md) | 有限例独立复算；[317a-check.py](rota-residual/317a-check.py) |
+| #318 | [重新打开种子：奇块精确一槽判据、秩五反控、限半径搜索](rota-residual/318-one-slot-repair.md) | 有限例独立复算；[318-319-check.py](rota-residual/318-319-check.py) |
+| #319 | [对指定种子，差秩一的 Rota 修复半径仍可线性增长](rota-residual/319-unbounded-repair-radius.md) | 有限例独立复算；[318-319-check.py](rota-residual/318-319-check.py) |
+| #320 | [差秩一也会使每条可选种子的修复半径线性增长](rota-residual/320-any-single-seed.md) | 正文含可手算检验 |
+
+## Frankl 四集：精确局部门槛、显式上界与近极值结构
+
+四集专项。#336 定下一个具体构型的精确门槛 5；#355 给 F(n) ≤ n(n−1)/4 + 220n + 1，系数 220 不宣最优。#337 和 #354 是同一全局上界的较早版本；不重复计算。没有证明一般 Frankl 猜想，也没有确定四集的精确全局门槛。
+
+| 编号 | 正文 | 有限复算与复核 |
+|---|---|---|
+| #336 | [Faviel 的共叶 pair star：精确门槛 5](frankl-four-sets/t-mathematics-2026-336-faviel-pair-star-exact-zh.md) | 有限证书独立复算；[t-mathematics-2026-336-pair-star-check.py](frankl-four-sets/t-mathematics-2026-336-pair-star-check.py) |
+| #337 | [Faviel 四集 Frankl 阈值：稳定化补全收费与显式线性余项](frankl-four-sets/t-mathematics-2026-337-faviel-four-sets-linear-bound-zh.md) | 补注另有有限独立复算；[t-mathematics-2026-337-linear-bound-check.py](frankl-four-sets/t-mathematics-2026-337-linear-bound-check.py) · [同一结果的独立复算补注](frankl-four-sets/t-mathematics-2026-337-nonuniform-order-addendum-2026-12-18.md) |
+| #339 | [四集非 FC 的无条件有界宽度：任意族删 O(n) 边后可 255 点成块覆盖](frankl-four-sets/t-mathematics-2026-339-unconditional-four-set-width-zh.md) | 作者稿，未独立复核；[t-mathematics-2026-339-unconditional-width-check.py](frankl-four-sets/t-mathematics-2026-339-unconditional-width-check.py) |
+| #340 | [任意四集近极值族的局部三根词法：除线性例外只剩 D₂/D₃/D₄](frankl-four-sets/t-mathematics-2026-340-four-set-local-tight-motifs-zh.md) | 作者稿，未独立复核；[t-mathematics-2026-340-four-set-local-motifs-check.py](frankl-four-sets/t-mathematics-2026-340-four-set-local-motifs-check.py) |
+| #341 | [四集普适宽度精确 9、近极值宽度精确 8；一个全局固定根模体模型](frankl-four-sets/t-mathematics-2026-341-four-set-sharp-width-global-motifs-zh.md) | 作者稿，未独立复核；[t-mathematics-2026-341-sharp-width-motifs-check.py](frankl-four-sets/t-mathematics-2026-341-sharp-width-motifs-check.py) |
+| #342 | [四集近极值的尖锐重交谱：三交普适，二交恰落在两端之间](frankl-four-sets/t-mathematics-2026-342-four-set-overlap-moments-zh.md) | 作者稿，未独立复核；[t-mathematics-2026-342-four-set-overlap-check.py](frankl-four-sets/t-mathematics-2026-342-four-set-overlap-check.py) |
+| #343 | [四集近极值的整块稳定性：有界共同尾叶强制拆掉交错](frankl-four-sets/t-mathematics-2026-343-ordered-motif-stability-zh.md) | 作者稿，未独立复核；[t-mathematics-2026-343-crossing-kernel-check.py](frankl-four-sets/t-mathematics-2026-343-crossing-kernel-check.py) |
+| #344 | [小有序补件不能提高四集阈值的线性下界](frankl-four-sets/t-mathematics-2026-344-four-set-ordered-small-gadgets-zh.md) | 作者稿，未独立复核；[t-mathematics-2026-344-small-gadget-bound-check.py](frankl-four-sets/t-mathematics-2026-344-small-gadget-bound-check.py) |
+| #349 | [十点 D₂+D₃ 混合补件：单向扇至多缺一边，仍不能改进线性下界](frankl-four-sets/t-mathematics-2026-349-ten-point-one-hole-fan-zh.md) | 作者稿，未独立复核；[t-mathematics-2026-349-ten-point-one-hole-fan-check.py](frankl-four-sets/t-mathematics-2026-349-ten-point-one-hole-fan-check.py) · 脚本需同目录 3 份数据 |
+| #350 | [保留经典四点有序主干的单调加边，不能改善四集阈值的线性项](frankl-four-sets/t-mathematics-2026-350-monotone-classical-four-set-stability-zh.md) | 作者稿，未独立复核；[t-mathematics-2026-350-monotone-classical-four-set-check.py](frankl-four-sets/t-mathematics-2026-350-monotone-classical-four-set-check.py) |
+| #351 | [经典四点有序主干的线性编辑稳定：删 o(n) 条仍不能改善线性项](frankl-four-sets/t-mathematics-2026-351-classical-four-set-edit-stability-zh.md) | 作者稿，未独立复核；[t-mathematics-2026-351-classical-four-set-edit-stability-check.py](frankl-four-sets/t-mathematics-2026-351-classical-four-set-edit-stability-check.py) |
+| #352 | [非线性基层的共享信用证书：双心、独立双瓣与一支共点叶的四集族](frankl-four-sets/t-mathematics-2026-352-nonlinear-block-credit-zh.md) | 作者稿，未独立复核；[t-mathematics-2026-352-nonlinear-block-credit-check.py](frankl-four-sets/t-mathematics-2026-352-nonlinear-block-credit-check.py) |
+| #353 | [非线性 FC 信用的多项式最大流化；带私有动态瓣的双块图](frankl-four-sets/t-mathematics-2026-353-flow-block-credit-zh.md) | 作者稿，未独立复核；[t-mathematics-2026-353-flow-block-credit-check.py](frankl-four-sets/t-mathematics-2026-353-flow-block-credit-check.py) |
+| #354 | [不相交后叶提升；整个重三集族非 FC，四集线性余项缩至 24496n](frankl-four-sets/t-mathematics-2026-354-private-leaves-heavy-triples-zh.md) | 作者稿，未独立复核；[t-mathematics-2026-354-private-leaves-heavy-triples-check.py](frankl-four-sets/t-mathematics-2026-354-private-leaves-heavy-triples-check.py) |
+| #355 | [随来源行变动的私人后叶证书，覆盖全部 17 型；四集线性余项降至 220n](frankl-four-sets/t-mathematics-2026-355-adaptive-private-leaves-zh.md) | 作者稿，未独立复核；[t-mathematics-2026-355-adaptive-private-leaves-check.py](frankl-four-sets/t-mathematics-2026-355-adaptive-private-leaves-check.py) |
+
+## 可复用工具：从共度表重建四集族
+
+这些方法依赖文中列明的输入和近极值结构；不是对任意超图都可用的重建保证。
+
+| 编号 | 正文 | 有限复算与复核 |
+|---|---|---|
+| #345 | [四集近极值的顶点度刚性与全体高共度分布](tools-and-algorithms/t-mathematics-2026-345-four-set-degree-and-codegree-limit-zh.md) | 作者稿，未独立复核；[t-mathematics-2026-345-four-set-degree-profile-check.py](tools-and-algorithms/t-mathematics-2026-345-four-set-degree-profile-check.py) |
+| #346 | [四集近极值：从带标号共度表稳健恢复原族到线性精度](tools-and-algorithms/t-mathematics-2026-346-four-set-codegree-reconstruction-zh.md) | 作者稿，未独立复核；[t-mathematics-2026-346-codegree-reconstruction-check.py](tools-and-algorithms/t-mathematics-2026-346-codegree-reconstruction-check.py) |
+| #347 | [四集近极值的次二次空间流式恢复](tools-and-algorithms/t-mathematics-2026-347-streaming-four-set-reconstruction-zh.md) | 作者稿，未独立复核；[t-mathematics-2026-347-streaming-reconstruction-check.py](tools-and-algorithms/t-mathematics-2026-347-streaming-reconstruction-check.py) |
+| #348 | [两遍线性词空间直接恢复四集根，并取得到模型类的加性常数近似](tools-and-algorithms/t-mathematics-2026-348-two-pass-four-set-root-reconstruction-zh.md) | 作者稿，未独立复核；[t-mathematics-2026-348-two-pass-root-reconstruction-check.py](tools-and-algorithms/t-mathematics-2026-348-two-pass-root-reconstruction-check.py) |
+
+## Frankl 公共叶：频率极限、提升判据与精确三点公式
+
+想看最新完整结果，先读 #359。它求出一个三点核心、任意公共叶数下的精确标记频率下确界；不能外推到一般并闭族。#356–358 是同路线的证明基础或其他规模结论，不把连续改进计作多道已解原题。
+
+| 编号 | 正文 | 有限复算与复核 |
+|---|---|---|
+| #356 | [固定核心、全公共叶的标记频率极限](frankl-common-leaves/t-mathematics-2026-356-common-leaf-marked-frequency-zh.md) | 作者稿，未独立复核；[t-mathematics-2026-356-common-leaf-marked-frequency-check.py](frankl-common-leaves/t-mathematics-2026-356-common-leaf-marked-frequency-check.py) |
+| #357 | [全公共叶提升的有限 FC 门槛：紧纤维兼容条件](frankl-common-leaves/t-mathematics-2026-357-exact-common-leaf-lifting-zh.md) | 作者稿，未独立复核；[t-mathematics-2026-357-exact-common-leaf-lifting-check.py](frankl-common-leaves/t-mathematics-2026-357-exact-common-leaf-lifting-check.py) |
+| #358 | [单根公共叶极限：核心增长的对数项和真正多叶增益](frankl-common-leaves/t-mathematics-2026-358-single-root-multileaf-zh.md) | 作者稿，未独立复核；[t-mathematics-2026-358-single-root-multileaf-check.py](frankl-common-leaves/t-mathematics-2026-358-single-root-multileaf-check.py) |
+| #359 | [三点单核、任意单叶花瓣的精确标记频率](frankl-common-leaves/t-mathematics-2026-359-exact-three-core-frequency-zh.md) | 作者稿，未独立复核；[t-mathematics-2026-359-exact-three-core-frequency-check.py](frankl-common-leaves/t-mathematics-2026-359-exact-three-core-frequency-check.py) |
+
+## 没有宣称解决什么
+
+一般 Rota 基猜想、一般 Frankl 猜想、Frankl 四集精确门槛均不在本批的已解清单。正文里的待解方向只是后续问题。部分稿件间存在引用关系，最新上界不抹掉旧方法，也不把旧稿与加强稿重复计作原题。
+
+[返回早期公开报告](../tanwei-report-zh.md) · [返回证明仓库总目录](../README.md)

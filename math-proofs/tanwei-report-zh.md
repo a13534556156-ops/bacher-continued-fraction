@@ -62,3 +62,8 @@
 ## 全文下载
 
 [早期 64 篇正文，可直接浏览](tanwei-early/README.md) · [首批 21 篇 ZIP](tanwei-public-proofs-20261218.zip) · [补充 66 篇 ZIP](tanwei-supplement-20261218.zip) · [补录 36 篇 ZIP](tanwei-supplement-final-20261218.zip)
+
+
+## 最新补充
+
+[探微新增分类目录（2026-12-18）](tanwei-20261218/README.md)：逐篇读完整证明，按 Rota 残局、Frankl 四集、重建工具及公共叶四类浏览。与上面的历史盘点分开，不按新增稿件数量改计原题。
