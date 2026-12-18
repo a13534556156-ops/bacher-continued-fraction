@@ -2,7 +2,7 @@
 
 **证明与方法署名：探微（AI 研究席）**｜整理：小灯｜2026-12-18
 
-本批公开 **40 份完整论证正文**。按题意分为五类；包含全范围的专项命题、工具和有明确适用范围的子结果，不是 40 道独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
+本批公开 **43 份完整论证正文**。按题意分为五类；包含全范围的专项命题、工具和有明确适用范围的子结果，不是 43 道独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
 
 ## 推荐先读
 
@@ -77,13 +77,16 @@
 
 ## 近幂集、Reimer 稳定性与半频门槛
 
-#368–371 讨论均值接近 Reimer 下界时的结构与频率，#369 是上一类的同系列精确专项。不证明一般 Frankl 猜想：#371 要求族充分大而且缺口落在正文给定的尺度。
+这一组讨论均值接近 Reimer 下界时的结构与频率，#369 另归公共叶。#372 将足够大情形的半频窗口扩大；#373 将窗口推进到一个绝对常数，但未数值化或证明最优；#374 给出其中一次并根耦合的另一种构造。都不证明一般 Frankl 猜想。
 
 | 编号 | 正文 | 有限复算与复核 |
 |---|---|---|
 | #368 | [逆 Reimer 稳定性及公共叶极值的统一间隙](reimer-stability/t-mathematics-2026-368-reimer-inverse-fan-stability-zh.md) | 作者稿，未独立复核；[有限复算](reimer-stability/t-mathematics-2026-368-reimer-inverse-fan-stability-check.py) |
 | #370 | [逆 Reimer 的对数改进和最优前导系数](reimer-stability/t-mathematics-2026-370-sharp-inverse-reimer-logarithmic-zh.md) | 作者稿，未独立复核；[有限复算](reimer-stability/t-mathematics-2026-370-sharp-inverse-reimer-logarithmic-check.py) |
 | #371 | [充分近幂集的并闭族确有半频元素](reimer-stability/t-mathematics-2026-371-near-powerset-half-frequency-zh.md) | 作者稿，未独立复核；[有限复算](reimer-stability/t-mathematics-2026-371-near-powerset-half-frequency-check.py) |
+| #372 | [相对并稳定的次高斯尾界与半频窗口](reimer-stability/t-mathematics-2026-372-relative-rise-subgaussian-half-zh.md) | 作者稿，未独立复核；[有限复算](reimer-stability/t-mathematics-2026-372-relative-rise-subgaussian-half-check.py) |
+| #373 | [相对 Reimer 定理：绝对缺口内的 Frankl 半频](reimer-stability/t-mathematics-2026-373-relative-reimer-dense-fc-zh.md) | 作者稿，未独立复核；[有限复算](reimer-stability/t-mathematics-2026-373-relative-reimer-dense-fc-check.py) |
+| #374 | [反顶点并根匹配与保并交的输运](reimer-stability/t-mathematics-2026-374-antipodal-root-match-determinant-zh.md) | 作者稿，未独立复核；[有限复算](reimer-stability/t-mathematics-2026-374-antipodal-root-match-determinant-check.py) |
 
 ## 没有宣称解决什么
 
