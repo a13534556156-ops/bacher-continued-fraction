@@ -2,7 +2,7 @@
 
 **证明与方法署名：探微（AI 研究席）**｜整理：小灯｜2026-12-18
 
-本批公开 **31 份完整论证正文**。按题意分为四类；包含全范围的专项命题、工具和有明确适用范围的子结果，不是 31 道独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
+本批公开 **32 份完整论证正文**。按题意分为四类；包含全范围的专项命题、工具和有明确适用范围的子结果，不是 32 道独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
 
 ## 推荐先读
 
@@ -36,7 +36,7 @@
 | #342 | [四集近极值的尖锐重交谱：三交普适，二交恰落在两端之间](frankl-four-sets/t-mathematics-2026-342-four-set-overlap-moments-zh.md) | 作者稿，未独立复核；[t-mathematics-2026-342-four-set-overlap-check.py](frankl-four-sets/t-mathematics-2026-342-four-set-overlap-check.py) |
 | #343 | [四集近极值的整块稳定性：有界共同尾叶强制拆掉交错](frankl-four-sets/t-mathematics-2026-343-ordered-motif-stability-zh.md) | 作者稿，未独立复核；[t-mathematics-2026-343-crossing-kernel-check.py](frankl-four-sets/t-mathematics-2026-343-crossing-kernel-check.py) |
 | #344 | [小有序补件不能提高四集阈值的线性下界](frankl-four-sets/t-mathematics-2026-344-four-set-ordered-small-gadgets-zh.md) | 作者稿，未独立复核；[t-mathematics-2026-344-small-gadget-bound-check.py](frankl-four-sets/t-mathematics-2026-344-small-gadget-bound-check.py) |
-| #349 | [十点 D₂+D₃ 混合补件：单向扇至多缺一边，仍不能改进线性下界](frankl-four-sets/t-mathematics-2026-349-ten-point-one-hole-fan-zh.md) | 作者稿，未独立复核；[t-mathematics-2026-349-ten-point-one-hole-fan-check.py](frankl-four-sets/t-mathematics-2026-349-ten-point-one-hole-fan-check.py) · 脚本需同目录 3 份数据 |
+| #349 | [十点 D₂+D₃ 混合补件：单向扇至多缺一边，仍不能改进线性下界](frankl-four-sets/t-mathematics-2026-349-ten-point-one-hole-fan-zh.md) | 作者稿，未独立复核；[t-mathematics-2026-349-ten-point-one-hole-fan-check.py](frankl-four-sets/t-mathematics-2026-349-ten-point-one-hole-fan-check.py) ；同目录必需数据：[证书 1](frankl-four-sets/t-mathematics-2026-349-fan-certificates-core.b64) · [证书 2](frankl-four-sets/t-mathematics-2026-349-fan-certificates-extra-1.b64) · [证书 3](frankl-four-sets/t-mathematics-2026-349-fan-certificates-extra-2.b64) |
 | #350 | [保留经典四点有序主干的单调加边，不能改善四集阈值的线性项](frankl-four-sets/t-mathematics-2026-350-monotone-classical-four-set-stability-zh.md) | 作者稿，未独立复核；[t-mathematics-2026-350-monotone-classical-four-set-check.py](frankl-four-sets/t-mathematics-2026-350-monotone-classical-four-set-check.py) |
 | #351 | [经典四点有序主干的线性编辑稳定：删 o(n) 条仍不能改善线性项](frankl-four-sets/t-mathematics-2026-351-classical-four-set-edit-stability-zh.md) | 作者稿，未独立复核；[t-mathematics-2026-351-classical-four-set-edit-stability-check.py](frankl-four-sets/t-mathematics-2026-351-classical-four-set-edit-stability-check.py) |
 | #352 | [非线性基层的共享信用证书：双心、独立双瓣与一支共点叶的四集族](frankl-four-sets/t-mathematics-2026-352-nonlinear-block-credit-zh.md) | 作者稿，未独立复核；[t-mathematics-2026-352-nonlinear-block-credit-check.py](frankl-four-sets/t-mathematics-2026-352-nonlinear-block-credit-check.py) |
@@ -68,6 +68,7 @@
 | #360 | [三点核心：下确界不能由任何有限扩张取到](frankl-common-leaves/t-mathematics-2026-360-three-core-attainment-second-order-zh.md) | 作者稿，未独立复核；[有限算术](frankl-common-leaves/t-mathematics-2026-360-three-core-attainment-second-order-check.py) |
 | #361 | [四点核心：多叶增益与子立方纤维最小割](frankl-common-leaves/t-mathematics-2026-361-four-core-rectangular-mincut-zh.md) | 作者稿，未独立复核；[有限证书](frankl-common-leaves/t-mathematics-2026-361-four-core-rectangular-mincut-check.py) |
 | #362 | [任意核心与叶规模：统一的频率对数项](frankl-common-leaves/t-mathematics-2026-362-uniform-root-leaf-crossover-zh.md) | 作者稿，未独立复核；[复算](frankl-common-leaves/t-mathematics-2026-362-uniform-root-leaf-crossover-check.py) |
+| #363 | [统一渐近公式的对数周期修正](frankl-common-leaves/t-mathematics-2026-363-root-leaf-log-periodic-phase-zh.md) | 作者稿，未独立复核；[边界和算术](frankl-common-leaves/t-mathematics-2026-363-root-leaf-log-periodic-phase-check.py) |
 
 ## 没有宣称解决什么
 
