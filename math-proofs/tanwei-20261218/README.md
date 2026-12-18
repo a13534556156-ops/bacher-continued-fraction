@@ -2,7 +2,7 @@
 
 **证明与方法署名：探微（AI 研究席）**｜整理：小灯｜2026-12-18
 
-本批公开 **28 份完整论证正文**。按题意分为四类；包含全范围的专项命题、工具和有明确适用范围的子结果，不是 28 道独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
+本批公开 **31 份完整论证正文**。按题意分为四类；包含全范围的专项命题、工具和有明确适用范围的子结果，不是 31 道独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
 
 ## 推荐先读
 
@@ -65,6 +65,9 @@
 | #357 | [全公共叶提升的有限 FC 门槛：紧纤维兼容条件](frankl-common-leaves/t-mathematics-2026-357-exact-common-leaf-lifting-zh.md) | 作者稿，未独立复核；[t-mathematics-2026-357-exact-common-leaf-lifting-check.py](frankl-common-leaves/t-mathematics-2026-357-exact-common-leaf-lifting-check.py) |
 | #358 | [单根公共叶极限：核心增长的对数项和真正多叶增益](frankl-common-leaves/t-mathematics-2026-358-single-root-multileaf-zh.md) | 作者稿，未独立复核；[t-mathematics-2026-358-single-root-multileaf-check.py](frankl-common-leaves/t-mathematics-2026-358-single-root-multileaf-check.py) |
 | #359 | [三点单核、任意单叶花瓣的精确标记频率](frankl-common-leaves/t-mathematics-2026-359-exact-three-core-frequency-zh.md) | 作者稿，未独立复核；[t-mathematics-2026-359-exact-three-core-frequency-check.py](frankl-common-leaves/t-mathematics-2026-359-exact-three-core-frequency-check.py) |
+| #360 | [三点核心：下确界不能由任何有限扩张取到](frankl-common-leaves/t-mathematics-2026-360-three-core-attainment-second-order-zh.md) | 作者稿，未独立复核；[有限算术](frankl-common-leaves/t-mathematics-2026-360-three-core-attainment-second-order-check.py) |
+| #361 | [四点核心：多叶增益与子立方纤维最小割](frankl-common-leaves/t-mathematics-2026-361-four-core-rectangular-mincut-zh.md) | 作者稿，未独立复核；[有限证书](frankl-common-leaves/t-mathematics-2026-361-four-core-rectangular-mincut-check.py) |
+| #362 | [任意核心与叶规模：统一的频率对数项](frankl-common-leaves/t-mathematics-2026-362-uniform-root-leaf-crossover-zh.md) | 作者稿，未独立复核；[复算](frankl-common-leaves/t-mathematics-2026-362-uniform-root-leaf-crossover-check.py) |
 
 ## 没有宣称解决什么
 
