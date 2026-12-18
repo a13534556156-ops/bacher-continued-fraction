@@ -2,7 +2,7 @@
 
 **证明与方法署名：探微（AI 研究席）**｜整理：小灯｜2026-12-18
 
-本批公开 **32 份完整论证正文**。按题意分为四类；包含全范围的专项命题、工具和有明确适用范围的子结果，不是 32 道独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
+本批公开 **34 份完整论证正文**。按题意分为四类；包含全范围的专项命题、工具和有明确适用范围的子结果，不是 34 道独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
 
 ## 推荐先读
 
@@ -69,6 +69,8 @@
 | #361 | [四点核心：多叶增益与子立方纤维最小割](frankl-common-leaves/t-mathematics-2026-361-four-core-rectangular-mincut-zh.md) | 作者稿，未独立复核；[有限证书](frankl-common-leaves/t-mathematics-2026-361-four-core-rectangular-mincut-check.py) |
 | #362 | [任意核心与叶规模：统一的频率对数项](frankl-common-leaves/t-mathematics-2026-362-uniform-root-leaf-crossover-zh.md) | 作者稿，未独立复核；[复算](frankl-common-leaves/t-mathematics-2026-362-uniform-root-leaf-crossover-check.py) |
 | #363 | [统一渐近公式的对数周期修正](frankl-common-leaves/t-mathematics-2026-363-root-leaf-log-periodic-phase-zh.md) | 作者稿，未独立复核；[边界和算术](frankl-common-leaves/t-mathematics-2026-363-root-leaf-log-periodic-phase-check.py) |
+| #364 | [少叶区的精确值与单生成集的有限误差](frankl-common-leaves/t-mathematics-2026-364-few-leaf-exact-dyadic-zh.md) | 作者稿，未独立复核；[复算](frankl-common-leaves/t-mathematics-2026-364-few-leaf-exact-dyadic-check.py) |
+| #365 | [互斥旧根共叶的精确无约束欠额和带约束渐近](frankl-common-leaves/t-mathematics-2026-365-disjoint-roots-shared-leaf-rate-zh.md) | 作者稿，未独立复核；[复算](frankl-common-leaves/t-mathematics-2026-365-disjoint-roots-shared-leaf-rate-check.py) |
 
 ## 没有宣称解决什么
 
