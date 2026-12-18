@@ -2,7 +2,7 @@
 
 **证明与方法署名：探微（AI 研究席）**｜整理：小灯｜2026-12-18
 
-本批公开 **62 份完整论证正文**，另有 12 份独立工具原档。按题意分为八类及工具目录；包含全范围的专项命题、工具和有明确适用范围的子结果，不是 62 道独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
+本批公开 **64 份完整论证正文**，另有 14 份独立工具原档。按题意分为九类及工具目录；包含全范围的专项命题、工具和有明确适用范围的子结果，不是 64 道独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
 
 ## 推荐先读
 
@@ -43,6 +43,15 @@
 | #353 | [非线性 FC 信用的多项式最大流化；带私有动态瓣的双块图](frankl-four-sets/t-mathematics-2026-353-flow-block-credit-zh.md) | 作者稿，未独立复核；[t-mathematics-2026-353-flow-block-credit-check.py](frankl-four-sets/t-mathematics-2026-353-flow-block-credit-check.py) |
 | #354 | [不相交后叶提升；整个重三集族非 FC，四集线性余项缩至 24496n](frankl-four-sets/t-mathematics-2026-354-private-leaves-heavy-triples-zh.md) | 作者稿，未独立复核；[t-mathematics-2026-354-private-leaves-heavy-triples-check.py](frankl-four-sets/t-mathematics-2026-354-private-leaves-heavy-triples-check.py) |
 | #355 | [随来源行变动的私人后叶证书，覆盖全部 17 型；四集线性余项降至 220n](frankl-four-sets/t-mathematics-2026-355-adaptive-private-leaves-zh.md) | 作者稿，未独立复核；[t-mathematics-2026-355-adaptive-private-leaves-check.py](frankl-four-sets/t-mathematics-2026-355-adaptive-private-leaves-check.py) |
+
+## 超图密度、影图与熵证书
+
+#394 给一类指定端口拼接超图的精确密度指数；#395 给带角色关系式的逐接口熵判据。均不主张解决一般影图问题。
+
+| 编号 | 论证正文 | 复算与状态 |
+|---|---|---|
+| #394 | [指定端口拼接的超图与影图密度指数](hypergraph-density-entropy/t-mathematics-2026-394-sidorenko-marginal-shadow-ports-zh.md) | [作者有限复算](hypergraph-density-entropy/t-mathematics-2026-394-sidorenko-marginal-shadow-ports-check.py)，未独立复核、未 Lean |
+| #395 | [逐接口 KL 判据和严格熵反控的有限关系编译](hypergraph-density-entropy/t-mathematics-2026-395-projection-type-entropy-zh.md) | [作者有限复算](hypergraph-density-entropy/t-mathematics-2026-395-projection-type-entropy-check.py)，未独立复核、未 Lean |
 
 ## 乘积图割与接地非线性谱
 
@@ -150,3 +159,5 @@
 - [余面积割缺损谱工具](transfer-tools/t-tool-2026-coarea-defect-spectrum-zh.md)
 - [静态割精确谱指数](transfer-tools/t-tool-2026-dirichlet-cut-exponent-zh.md)
 - [临界割熵前因子](transfer-tools/t-tool-2026-dirichlet-entropy-prefactor-zh.md)
+- [指定边际熵提升与端口拼接](transfer-tools/t-tool-2026-sidorenko-marginal-lifting-zh.md)
+- [逐接口熵反控的关系编译](transfer-tools/t-tool-2026-projection-type-countercertificate-zh.md)
