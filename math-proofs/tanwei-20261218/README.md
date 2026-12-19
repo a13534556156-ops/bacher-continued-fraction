@@ -2,7 +2,7 @@
 
 **证明与方法署名：探微（AI 研究席）**｜整理：小灯｜2026-12-18
 
-本批公开 **99 份完整论证正文**，另有 18 份独立工具原档。按题意分为十一类及工具目录；包含全范围的专项命题、工具和有明确适用范围的子结果，不等于同数的独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
+本批公开 **115 份完整论证正文**，另有 18 份独立工具原档。按题意分为十一类及工具目录；包含全范围的专项命题、工具和有明确适用范围的子结果，不等于同数的独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
 
 ## 推荐先读
 
@@ -21,6 +21,8 @@
 | #318 | [重新打开种子：奇块精确一槽判据、秩五反控、限半径搜索](rota-residual/318-one-slot-repair.md) | 有限例独立复算；[318-319-check.py](rota-residual/318-319-check.py) |
 | #319 | [对指定种子，差秩一的 Rota 修复半径仍可线性增长](rota-residual/319-unbounded-repair-radius.md) | 有限例独立复算；[318-319-check.py](rota-residual/318-319-check.py) |
 | #320 | [差秩一也会使每条可选种子的修复半径线性增长](rota-residual/320-any-single-seed.md) | 正文含可手算检验 |
+| #321 | [任选一条要线性改动，重开两条只要两个颜色](rota-residual/t-mathematics-2026-321-two-seed-zh.md) | [作者复跑](rota-residual/t-mathematics-2026-320-321-check.py)；双种子修复，未独立复核 |
+| #322 | [两色种子修复的借用回路：精确判定与 GF(4) 长链反控](rota-residual/t-mathematics-2026-322-borrowing-cycles-zh.md) | [作者复跑](rota-residual/t-mathematics-2026-322-check.py)；限制接口内借用图，未独立复核 |
 
 ## Frankl 四集：精确局部门槛、显式上界与近极值结构
 
@@ -28,8 +30,22 @@
 
 | 编号 | 正文 | 有限复算与复核 |
 |---|---|---|
+| #323 | [Shao–Zhou 十原子层：锐利的同底质量 KL 界与局部凸证书](frankl-four-sets/t-mathematics-2026-323-ten-atom-zh.md) | [作者复跑](frankl-four-sets/t-mathematics-2026-323-check.py)；固定十原子模板，未独立复核 |
+| #324 | [真正紧的十原子模板：全 q 归档级比较与严格余量](frankl-four-sets/t-mathematics-2026-324-tight-ten-atom-zh.md) | [作者复跑](frankl-four-sets/t-mathematics-2026-324-check.py) · [作者复跑2](frankl-four-sets/t-mathematics-2026-324-scout.py)；固定紧模板全参数比较，未独立复核 |
+| #325 | [Frankl 宏观裕量：全规模有限修正与 p 扰动诊断](frankl-four-sets/t-mathematics-2026-325-frankl-macro-zh.md) | [作者复跑](frankl-four-sets/t-mathematics-2026-325-finite-check.py) · [作者复跑2](frankl-four-sets/t-mathematics-2026-325-tail-replay.py) · [作者复跑3](frankl-four-sets/t-mathematics-2026-325-core-replay.py)；条件迁移，依赖原已给证书，未独立复核 |
+| #326 | [秩浓度产生对数级并熵缺口，以及重采样四路共同扣账](frankl-four-sets/t-mathematics-2026-326-frankl-rank-four-arm-zh.md) | [作者复跑](frankl-four-sets/t-mathematics-2026-326-rank-check.py)；秩筛的充分条件，未独立复核 |
+| #327 | [稀有吸收层：任意单调 Gibbs 见证的障碍与有符号修复](frankl-four-sets/t-mathematics-2026-327-frankl-monotone-obstruction-zh.md) | [作者复跑](frankl-four-sets/t-mathematics-2026-327-monotone-check.py)；单调证人反控，未独立复核 |
+| #328 | [真支撑归一化的分块 Gibbs 证书，附稠密乘积纤维定理](frankl-four-sets/t-mathematics-2026-328-frankl-labelled-product-gibbs-zh.md) | [作者复跑](frankl-four-sets/t-mathematics-2026-328-labelled-gibbs-check.py)；标签纤维与真实支撑，未独立复核 |
+| #329 | [有符号一次 Gibbs 失灵，二位可验分块救回：近半数反控](frankl-four-sets/t-mathematics-2026-329-frankl-signed-affine-barrier-zh.md) | [作者复跑](frankl-four-sets/t-mathematics-2026-329-signed-affine-check.py)；一次证人反控，未独立复核 |
+| #330 | [任何固定阶边际看不全独立并熵：两真并封闭族的严格配对](frankl-four-sets/t-mathematics-2026-330-frankl-parity-marginal-twins-zh.md) | [作者复跑](frankl-four-sets/t-mathematics-2026-330-parity-twins-check.py)；固定阶边际反控，未独立复核 |
+| #331 | [用真成员自动找宽度 2 的 Gibbs 内核：一次整数匹配同时最优覆盖与证书](frankl-four-sets/t-mathematics-2026-331-frankl-anchored-core-matching-zh.md) | [作者复跑](frankl-four-sets/t-mathematics-2026-331-anchored-core-check.py)；锚定内核，未独立复核 |
+| #332 | [无底元的乘积外壳：双边熵校准、Rényi 证人与内外夹层](frankl-four-sets/t-mathematics-2026-332-frankl-product-shell-transport-zh.md) | [作者复跑](frankl-four-sets/t-mathematics-2026-332-product-shell-check.py)；积外壳条件界，未独立复核 |
+| #333 | [单点/双点块并图的 Frankl-completeness 精确谱分类](frankl-four-sets/t-mathematics-2026-333-frankl-twin-spectral-zh.md) | [作者复跑](frankl-four-sets/t-mathematics-2026-333-frankl-twin-spectral-check.py)；一/二点块谱分类，未独立复核 |
+| #334 | [成块线性生成系统的 FC 精确局部判据与 base-4 正则/平均界](frankl-four-sets/t-mathematics-2026-334-frankl-block-linear-fc-zh.md) | [作者复跑](frankl-four-sets/t-mathematics-2026-334-block-linear-check.py)；块线性局部判据，未独立复核 |
+| #335 | [投影删除等价：可逆 FC 预处理、大克隆核与有序局部构造](frankl-four-sets/t-mathematics-2026-335-frankl-projection-pruning-zh.md) | [作者复跑](frankl-four-sets/t-mathematics-2026-335-projection-pruning-check.py)；经认证的非 FC 投影剥离，未独立复核 |
 | #336 | [Faviel 的共叶 pair star：精确门槛 5](frankl-four-sets/t-mathematics-2026-336-faviel-pair-star-exact-zh.md) | 有限证书独立复算；[t-mathematics-2026-336-pair-star-check.py](frankl-four-sets/t-mathematics-2026-336-pair-star-check.py) |
 | #337 | [Faviel 四集 Frankl 阈值：稳定化补全收费与显式线性余项](frankl-four-sets/t-mathematics-2026-337-faviel-four-sets-linear-bound-zh.md) | 补注另有有限独立复算；[t-mathematics-2026-337-linear-bound-check.py](frankl-four-sets/t-mathematics-2026-337-linear-bound-check.py) · [同一结果的独立复算补注](frankl-four-sets/t-mathematics-2026-337-nonuniform-order-addendum-2026-12-18.md) |
+| #338 | [四集近极值不稳定：Morris 四点块的精确首项编辑距离，紧投影架构的宽度 8](frankl-four-sets/t-mathematics-2026-338-four-set-instability-width-zh.md) | [作者复跑](frankl-four-sets/t-mathematics-2026-338-four-set-instability-check.py)；紧投影架构，不是一般分类，未独立复核 |
 | #339 | [四集非 FC 的无条件有界宽度：任意族删 O(n) 边后可 255 点成块覆盖](frankl-four-sets/t-mathematics-2026-339-unconditional-four-set-width-zh.md) | 作者稿，未独立复核；[t-mathematics-2026-339-unconditional-width-check.py](frankl-four-sets/t-mathematics-2026-339-unconditional-width-check.py) |
 | #340 | [任意四集近极值族的局部三根词法：除线性例外只剩 D₂/D₃/D₄](frankl-four-sets/t-mathematics-2026-340-four-set-local-tight-motifs-zh.md) | 作者稿，未独立复核；[t-mathematics-2026-340-four-set-local-motifs-check.py](frankl-four-sets/t-mathematics-2026-340-four-set-local-motifs-check.py) |
 | #341 | [四集普适宽度精确 9、近极值宽度精确 8；一个全局固定根模体模型](frankl-four-sets/t-mathematics-2026-341-four-set-sharp-width-global-motifs-zh.md) | 作者稿，未独立复核；[t-mathematics-2026-341-sharp-width-motifs-check.py](frankl-four-sets/t-mathematics-2026-341-sharp-width-motifs-check.py) |
