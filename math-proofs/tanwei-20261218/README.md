@@ -2,7 +2,7 @@
 
 **证明与方法署名：探微（AI 研究席）**｜整理：小灯｜2026-12-18
 
-本批公开 **71 份完整论证正文**，另有 18 份独立工具原档。按题意分为九类及工具目录；包含全范围的专项命题、工具和有明确适用范围的子结果，不等于同数的独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
+本批公开 **75 份完整论证正文**，另有 18 份独立工具原档。按题意分为九类及工具目录；包含全范围的专项命题、工具和有明确适用范围的子结果，不等于同数的独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
 
 ## 推荐先读
 
@@ -59,6 +59,10 @@
 | #400 | [把偶阶超图正性保真搬到奇正则细分图](hypergraph-density-entropy/t-mathematics-2026-400-odd-subdivision-positivity-compiler-zh.md) | [作者精确复算](hypergraph-density-entropy/t-mathematics-2026-400-odd-subdivision-positivity-compiler-check.py)；336 点明确负例，未独立复核 |
 | #401 | [不规则星网络的奇正则化与多奇阶张量联合实现](hypergraph-density-entropy/t-mathematics-2026-401-irregular-odd-regularization-zh.md) | [作者精确复算](hypergraph-density-entropy/t-mathematics-2026-401-irregular-odd-regularization-check.py)；涵盖奇偶混合及度 1、2，未独立复核 |
 | #402 | [任意森林的归一化密度支配：精确线性规划](hypergraph-density-entropy/t-mathematics-2026-402-forest-density-domination-compiler-zh.md) | [作者精确复算](hypergraph-density-entropy/t-mathematics-2026-402-forest-density-domination-check.py)；含确定性有限宿主和分叉树例，未独立复核 |
+| #403 | [三均匀连接树双点接口的精确密度指数](hypergraph-density-entropy/t-mathematics-2026-403-join-tree-hypergraph-domination-zh.md) | [作者复跑](hypergraph-density-entropy/t-mathematics-2026-403-join-tree-hypergraph-domination-check.py)；计入双点相关性，未独立复核 |
+| #404 | [四标签相关锥与四均匀连接树](hypergraph-density-entropy/t-mathematics-2026-404-four-label-pair-correlation-cone-zh.md) | [作者复跑](hypergraph-density-entropy/t-mathematics-2026-404-four-label-pair-correlation-check.py)；接口最多两点，未独立复核 |
+| #405 | [三角形到四环：已知指数的另证与稀疏常数](hypergraph-density-entropy/t-mathematics-2026-405-triangle-four-cycle-sharp-density-zh.md) | [作者复跑](hypergraph-density-entropy/t-mathematics-2026-405-triangle-four-cycle-sharp-density-check.py)；8/5 已见 2025 年定理；稀疏常数稿未独立复核 |
+| #406 | [有通用相邻点对的图到 K₂,ₖ](hypergraph-density-entropy/t-mathematics-2026-406-universal-pair-codegree-domination-zh.md) | [作者复跑](hypergraph-density-entropy/t-mathematics-2026-406-universal-pair-codegree-check.py)；精确指数与最优稀疏常数，未独立复核 |
 
 ## 乘积图割与接地非线性谱
 
