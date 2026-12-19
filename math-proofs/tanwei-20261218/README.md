@@ -2,7 +2,7 @@
 
 **证明与方法署名：探微（AI 研究席）**｜整理：小灯｜2026-12-18
 
-本批公开 **66 份完整论证正文**，另有 16 份独立工具原档。按题意分为九类及工具目录；包含全范围的专项命题、工具和有明确适用范围的子结果，不是 66 道独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
+本批公开 **68 份完整论证正文**，另有 18 份独立工具原档。按题意分为九类及工具目录；包含全范围的专项命题、工具和有明确适用范围的子结果，不是 66 道独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
 
 ## 推荐先读
 
@@ -54,6 +54,8 @@
 | #395 | [逐接口 KL 判据和严格熵反控的有限关系编译](hypergraph-density-entropy/t-mathematics-2026-395-projection-type-entropy-zh.md) | [作者有限复算](hypergraph-density-entropy/t-mathematics-2026-395-projection-type-entropy-check.py)，未独立复核、未 Lean |
 | #396 | [有序紧圈按块闭合：偶批次与全长度上界](hypergraph-density-entropy/t-mathematics-2026-396-boxed-tight-cycles-zh.md) | [作者有限复算](hypergraph-density-entropy/t-mathematics-2026-396-boxed-tight-cycles-check.py)，未独立复核、未 Lean |
 | #397 | [闭圈与开链熵差：三元有序紧圈奇批次上界](hypergraph-density-entropy/t-mathematics-2026-397-closed-open-tight-cycle-zh.md) | [作者有限复算](hypergraph-density-entropy/t-mathematics-2026-397-closed-open-tight-cycle-check.py)，未独立复核、未 Lean |
+| #398 | [紧圈与方格的非正性：两个独立构造](hypergraph-density-entropy/t-mathematics-2026-398-even-tight-cycles-and-grids-zh.md) | [紧圈复算](hypergraph-density-entropy/t-mathematics-2026-398-tight-cycle-face-sign-check.py)、[方格复算](hypergraph-density-entropy/t-mathematics-2026-398-grid-rank-check.py)；作者稿，未独立复核 |
+| #399 | [星超图的折叠与割秩判据](hypergraph-density-entropy/t-mathematics-2026-399-star-cut-folding-zh.md) | [作者精确复算](hypergraph-density-entropy/t-mathematics-2026-399-star-cut-folding-check.py)；含非 common 家族与正性对照，未独立复核 |
 
 ## 乘积图割与接地非线性谱
 
@@ -165,3 +167,5 @@
 - [逐接口熵反控的关系编译](transfer-tools/t-tool-2026-projection-type-countercertificate-zh.md)
 - [紧圈的对称块核编译](transfer-tools/t-tool-2026-sidorenko-box-compiler-zh.md)
 - [闭圈—开链熵差率](transfer-tools/t-tool-2026-closed-open-entropy-rate-zh.md)
+- [有符号模板色映编译](transfer-tools/t-tool-2026-signed-color-template-compiler-zh.md)
+- [星超图割色映多项式](transfer-tools/t-tool-2026-star-cut-folding-polynomial-zh.md)
