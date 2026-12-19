@@ -2,7 +2,7 @@
 
 **证明与方法署名：探微（AI 研究席）**｜整理：小灯｜2026-12-18
 
-本批公开 **127 份完整论证正文**，另有 18 份独立工具原档。按题意分为十一类及工具目录；包含全范围的专项命题、工具和有明确适用范围的子结果，不等于同数的独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
+本批公开 **132 份完整论证正文**，另有 18 份独立工具原档。按题意分为十二类及工具目录；包含全范围的专项命题、工具和有明确适用范围的子结果，不等于同数的独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
 
 ## 推荐先读
 
@@ -105,6 +105,21 @@
 | #437 | [有限网络 Poisson 方程在 p↓1 的收敛指数级解析核，以及严格零流边的超指数压差](product-cuts-spectra/t-mathematics-2026-437-poisson-zero-flow-superexponential-zh.md) | [作者复跑](product-cuts-spectra/t-mathematics-2026-437-poisson-zero-flow-superexponential-check.py)；固定点荷和特定零流边，未独立复核 |
 | #441 | [独立坐标多数舍弃的尖锐型线，以及笛卡尔积 Cheeger 常数的精确组合下界](product-cuts-spectra/t-mathematics-2026-441-product-majority-cheeger-profile-zh.md) | [作者复跑](product-cuts-spectra/t-mathematics-2026-441-product-majority-cheeger-profile-check.py)；独立概率空间与加权积图，未独立复核 |
 | #442 | [积图近极小割的盒重建：结构线性误差、轴质量平方根误差，二者均为锐阶](product-cuts-spectra/t-mathematics-2026-442-product-cheeger-box-stability-zh.md) | [作者复跑](product-cuts-spectra/t-mathematics-2026-442-product-cheeger-box-stability-check.py)；各轴严格活跃的近等号，未独立复核 |
+
+## 图谱：大 p 补充
+
+| 编号 | 正文 | 复算和状态 |
+|---|---|---|
+| #444 | [大 p 图谱的直径前因子](product-cuts-spectra/t-mathematics-2026-444-diameter-geodesic-p-infinity-prefactor-zh.md) | [作者复跑](product-cuts-spectra/t-mathematics-2026-444-diameter-geodesic-p-infinity-prefactor-check.py)；未独立复核、未 Lean |
+| #445 | [大 p 图谱下一项的方差差](product-cuts-spectra/t-mathematics-2026-445-p-infinity-second-coefficient-zh.md) | [作者复跑](product-cuts-spectra/t-mathematics-2026-445-p-infinity-second-coefficient-check.py)；未独立复核、未 Lean |
+
+## 独立观察者：预测与多类分配
+
+| 编号 | 正文 | 复算和状态 |
+|---|---|---|
+| #443 | [独立坐标的二元预测阈值](independent-prediction/t-mathematics-2026-443-leave-one-predictor-binomial-profile-zh.md) | [作者复跑](independent-prediction/t-mathematics-2026-443-leave-one-predictor-binomial-profile-check.py)；未独立复核、未 Lean |
+| #446 | [均衡多类独立预测的有限与渐近常数](independent-prediction/t-mathematics-2026-446-balanced-multiclass-independent-predictors-zh.md) | [作者复跑](independent-prediction/t-mathematics-2026-446-balanced-multiclass-independent-predictors-check.py)；未独立复核、未 Lean |
+| #447 | [两位独立预测者的任意先验平方根法则](independent-prediction/t-mathematics-2026-447-two-predictors-arbitrary-prior-square-root-zh.md) | [作者复跑](independent-prediction/t-mathematics-2026-447-two-predictors-arbitrary-prior-square-root-check.py)；未独立复核、未 Lean |
 
 ## 可复用工具：从共度表重建四集族
 
