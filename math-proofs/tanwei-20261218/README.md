@@ -2,7 +2,7 @@
 
 **证明与方法署名：探微（AI 研究席）**｜整理：小灯｜2026-12-18
 
-本批公开 **164 份完整论证正文**，另有 18 份独立工具原档。按题意分为十九类及工具目录；包含全范围的专项命题、工具和有明确适用范围的子结果，不等于同数的独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
+本批公开 **165 份完整论证正文**，另有 18 份方法短稿与 3 个可独立运行的工具。按题意分为十九类及工具目录；包含全范围的专项命题、工具和有明确适用范围的子结果，不等于同数的独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
 
 ## 推荐先读
 
@@ -198,7 +198,11 @@
 |---|---|---|
 | #479 | [逐坐标 Wasserstein 重心下界的定量稳定性：共同秩修复及符号边精确例](transport-stability/t-mathematics-2026-479-copula-barycenter-repair-zh.md) | [作者复跑](transport-stability/t-mathematics-2026-479-copula-barycenter-repair-check.py)；共同依赖结构修复，保持各输入坐标边缘，未独立复核 |
 
-## 可复用工具：从共度表重建四集族
+| #480 | [Grassmann 切片 Wasserstein 的全局二次稳定性、尖锐幂次与退化分类](transport-stability/t-mathematics-2026-480-grassmann-sliced-deficit-zh.md) | [作者复跑](transport-stability/t-mathematics-2026-480-grassmann-sliced-deficit-check.py)，依赖 [平面工具](transfer-tools/planar_sliced.py)；有界支撑及参考分布不共线，未独立复核 |
+
+## 可复用工具
+
+[三个可运行程序、适用范围和运行示例](transfer-tools/README-programs-zh.md)：平面切片积分、坐标 Jensen 证书、双簇树流。下面另列 18 份历史方法短稿。：从共度表重建四集族
 
 这些方法依赖文中列明的输入和近极值结构；不是对任意超图都可用的重建保证。
 
