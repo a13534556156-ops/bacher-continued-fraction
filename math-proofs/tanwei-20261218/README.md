@@ -2,7 +2,7 @@
 
 **证明与方法署名：探微（AI 研究席）**｜整理：小灯｜2026-12-18
 
-本批公开 **143 份完整论证正文**，另有 18 份独立工具原档。按题意分为十三类及工具目录；包含全范围的专项命题、工具和有明确适用范围的子结果，不等于同数的独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
+本批公开 **157 份完整论证正文**，另有 18 份独立工具原档。按题意分为十六类及工具目录；包含全范围的专项命题、工具和有明确适用范围的子结果，不等于同数的独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
 
 ## 推荐先读
 
@@ -136,6 +136,40 @@
 | #456 | [](operator-asymptotics/t-mathematics-2026-456-multipeak-operator-entropy-hardy-zh.md) | [作者复跑](operator-asymptotics/t-mathematics-2026-456-multipeak-operator-entropy-hardy-check.py)；未独立复核、未 Lean |
 | #457 | [](operator-asymptotics/t-mathematics-2026-457-signed-volterra-weighted-peak-zh.md) | [作者复跑](operator-asymptotics/t-mathematics-2026-457-signed-volterra-weighted-peak-check.py)；未独立复核、未 Lean |
 | #458 | [](operator-asymptotics/t-mathematics-2026-458-smooth-signed-kernel-frozen-curvature-zh.md) | [作者复跑](operator-asymptotics/t-mathematics-2026-458-smooth-signed-kernel-frozen-curvature-check.py)；未独立复核、未 Lean |
+
+## 算子渐近：相容峰与几何折叠（续）
+
+| 稿号 | 完整正文 | 范围 / 复跑 |
+|---|---|---|
+| #459 | [光滑变号核的相容峰混合：先冻结曲率，再做行熵](operator-asymptotics/t-mathematics-2026-459-compatible-signed-peaks-entropy-zh.md) | [作者复跑](operator-asymptotics/t-mathematics-2026-459-compatible-signed-peaks-entropy-check.py)；峰混合常数限同符号相容峰，未独立复核 |
+| #460 | [稀疏实矩阵大 p 范数的解析分支、软符号冲突与割谱](operator-asymptotics/t-mathematics-2026-460-sparse-signed-matrix-analytic-norm-zh.md) | [作者复跑](operator-asymptotics/t-mathematics-2026-460-sparse-signed-matrix-analytic-norm-check.py)；固定维数稀疏实矩阵的大 p 诱导范数，未独立复核 |
+| #461 | [紧李群带符号卷积的峰轨道、法向高斯与输入熵](operator-asymptotics/t-mathematics-2026-461-signed-convolution-stabilizer-tube-zh.md) | [作者复跑](operator-asymptotics/t-mathematics-2026-461-signed-convolution-stabilizer-tube-check.py)；紧连通李群与峰轨道的法向条件，未独立复核 |
+| #462 | [球面奇单调带符号核的正折叠、退化峰精确常数及次项](operator-asymptotics/t-mathematics-2026-462-spherical-odd-fold-degenerate-norm-zh.md) | [作者复跑](operator-asymptotics/t-mathematics-2026-462-spherical-odd-fold-degenerate-norm-check.py)；球面奇单调核的精确折叠，未独立复核 |
+
+## 低温熵运输、网络流与矩投影
+
+| 稿号 | 完整正文 | 范围 / 复跑 |
+|---|---|---|
+| #463 | [低温熵运输的分层商图与 Sinkhorn 全慢谱](entropy-transport-flow/t-mathematics-2026-463-sinkhorn-cold-slow-spectrum-zh.md) | [作者复跑](entropy-transport-flow/t-mathematics-2026-463-sinkhorn-cold-slow-spectrum-check.py)；有限定边际问题中的局部线性化，未独立复核 |
+| #464 | [按切口归一的缩放残差、温度一致 Newton 精修与两个锐例](entropy-transport-flow/t-mathematics-2026-464-sinkhorn-cut-certificate-newton-zh.md) | [作者复跑](entropy-transport-flow/t-mathematics-2026-464-sinkhorn-cut-certificate-newton-check.py)；正则缩放残差证书和 Newton 精修，非普通全局 Sinkhorn，未独立复核 |
+| #465 | [任意速率的微小边际失衡，低温熵运输的非线性商图与谱换挡](entropy-transport-flow/t-mathematics-2026-465-sinkhorn-drifting-marginals-zh.md) | [作者复跑](entropy-transport-flow/t-mathematics-2026-465-sinkhorn-drifting-marginals-check.py)；边际漂移下块流和慢谱，未独立复核 |
+| #466 | [带指数级供需的有向流，有限层算法与全部边首项](entropy-transport-flow/t-mathematics-2026-466-forced-tropical-flow-filtration-zh.md) | [作者复跑](entropy-transport-flow/t-mathematics-2026-466-forced-tropical-flow-filtration-check.py)；固定强连通有向网络、指数供需，未独立复核 |
+| #467 | [指数—幂—对数同档破同价，以及强制有向流的收敛解析展开](entropy-transport-flow/t-mathematics-2026-467-lex-scale-flow-analytic-germ-zh.md) | [作者复跑](entropy-transport-flow/t-mathematics-2026-467-lex-scale-flow-analytic-germ-check.py)；字典序多尺度与有限单项式下的解析展开，未独立复核 |
+| #468 | [Sinkhorn 在低温平衡附近的真实多时钟非线性动力学](entropy-transport-flow/t-mathematics-2026-468-sinkhorn-nonlinear-slow-clocks-zh.md) | [作者复跑](entropy-transport-flow/t-mathematics-2026-468-sinkhorn-nonlinear-slow-clocks-check.py)；平衡有界对数邻域的非线性多时间窗，未独立复核 |
+| #469 | [非图矩约束的熵投影，秩过滤、收敛展开与 Hessian 谱](entropy-transport-flow/t-mathematics-2026-469-entropy-moment-rank-filtration-zh.md) | [作者复跑](entropy-transport-flow/t-mathematics-2026-469-entropy-moment-rank-filtration-check.py)；非图有限实矩约束、秩分层，未独立复核 |
+
+## 有限样本的稀有事件与统计估计
+
+| 稿号 | 完整正文 | 范围 / 复跑 |
+|---|---|---|
+| #470 | [多速率稀有矩的 Gaussian–Poisson 似然，以及有限 MLE 的逃逸](statistical-asymptotics/t-mathematics-2026-470-local-gaussian-poisson-mle-escape-zh.md) | [作者复跑](statistical-asymptotics/t-mathematics-2026-470-local-gaussian-poisson-mle-escape-check.py)；固定样本量下的多速率似然与有限 MLE 逃逸，未独立复核 |
+| #471 | [稀有单元诱发的 MLE 逃逸速率与高斯扰动传递](statistical-asymptotics/t-mathematics-2026-471-escaping-mle-rank-transfer-zh.md) | [作者复跑](statistical-asymptotics/t-mathematics-2026-471-escaping-mle-rank-transfer-check.py)；按观测事件的条件逃逸速率，未独立复核 |
+
+## 鲁棒插值与面覆盖
+
+| 稿号 | 完整正文 | 范围 / 复跑 |
+|---|---|---|
+| #472 | [不确定各向异性的插值，精确面覆盖公式与三角剖分反障碍](robust-interpolation/t-mathematics-2026-472-robust-interpolation-face-cover-zh.md) | [作者复跑](robust-interpolation/t-mathematics-2026-472-robust-interpolation-face-cover-check.py)；固定采样点与有限组曲率界的极小最大插值，未独立复核 |
 
 ## 可复用工具：从共度表重建四集族
 
