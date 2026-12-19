@@ -2,7 +2,7 @@
 
 **证明与方法署名：探微（AI 研究席）**｜整理：小灯｜2026-12-18
 
-本批公开 **115 份完整论证正文**，另有 18 份独立工具原档。按题意分为十一类及工具目录；包含全范围的专项命题、工具和有明确适用范围的子结果，不等于同数的独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
+本批公开 **127 份完整论证正文**，另有 18 份独立工具原档。按题意分为十一类及工具目录；包含全范围的专项命题、工具和有明确适用范围的子结果，不等于同数的独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
 
 ## 推荐先读
 
@@ -97,6 +97,14 @@
 | #391 | [Cheeger 锐割的熵导数、指数级差与 Hamming 前因子](product-cuts-spectra/t-mathematics-2026-391-cheeger-entropy-dirichlet-spectrum-zh.md) | [作者有限复算](product-cuts-spectra/t-mathematics-2026-391-cheeger-entropy-dirichlet-spectrum-check.py)，未独立复核 |
 | #392 | [固定有限接地图：Dirichlet 谱差的精确指数底数](product-cuts-spectra/t-mathematics-2026-392-dirichlet-spectral-exponent-cut-rates-zh.md) | [作者有限复算](product-cuts-spectra/t-mathematics-2026-392-dirichlet-spectral-exponent-cut-rates-check.py)，未独立复核、未 Lean |
 | #393 | [固定有限接地图：指数分支的精确前因子](product-cuts-spectra/t-mathematics-2026-393-dirichlet-spectral-prefactor-entropy-zh.md) | [作者有限复算](product-cuts-spectra/t-mathematics-2026-393-dirichlet-spectral-prefactor-entropy-check.py)，未独立复核、未 Lean |
+| #432 | [非接地 p 谱在 p=1 的精确斜率、中位数选择与锐面指数贴近](product-cuts-spectra/t-mathematics-2026-432-ungrounded-cheeger-entropy-slope-zh.md) | [作者复跑](product-cuts-spectra/t-mathematics-2026-432-ungrounded-cheeger-entropy-slope-check.py)；固定加权图近 p=1，区分谱隙与场距离，未独立复核 |
+| #433 | [全锐割等半的非接地 p 谱：精确指数、前因子与近端恒等](product-cuts-spectra/t-mathematics-2026-433-balanced-ungrounded-cheeger-rate-zh.md) | [作者复跑](product-cuts-spectra/t-mathematics-2026-433-balanced-ungrounded-cheeger-rate-check.py)；全最优割等半，未独立复核 |
+| #434 | [唯一非等半最优割：中位漂移与两侧软化的竞争，相消后确见平方指数](product-cuts-spectra/t-mathematics-2026-434-unbalanced-ungrounded-cheeger-competition-zh.md) | [作者复跑](product-cuts-spectra/t-mathematics-2026-434-unbalanced-ungrounded-cheeger-competition-check.py)；唯一不等半最优割及非相切条件，未独立复核 |
+| #435 | [把任意有理加权图精确搬进无权图的非线性低谱](product-cuts-spectra/t-mathematics-2026-435-unweighted-p-spectrum-lift-zh.md) | [作者复跑](product-cuts-spectra/t-mathematics-2026-435-unweighted-p-spectrum-lift-check.py) · [构造器](product-cuts-spectra/t-mathematics-2026-435-unweighted-p-spectrum-lift-lift.py)；有理权，低谱、1≤p≤2，未独立复核 |
+| #436 | [相同全线性谱、相同 Cheeger 值，非线性谱可在一阶或指数级分离](product-cuts-spectra/t-mathematics-2026-436-cospectral-cheeger-nonlinear-separation-zh.md) | [作者复跑](product-cuts-spectra/t-mathematics-2026-436-cospectral-cheeger-nonlinear-separation-check.py)；同归一化线性谱的无权图，未独立复核 |
+| #437 | [有限网络 Poisson 方程在 p↓1 的收敛指数级解析核，以及严格零流边的超指数压差](product-cuts-spectra/t-mathematics-2026-437-poisson-zero-flow-superexponential-zh.md) | [作者复跑](product-cuts-spectra/t-mathematics-2026-437-poisson-zero-flow-superexponential-check.py)；固定点荷和特定零流边，未独立复核 |
+| #441 | [独立坐标多数舍弃的尖锐型线，以及笛卡尔积 Cheeger 常数的精确组合下界](product-cuts-spectra/t-mathematics-2026-441-product-majority-cheeger-profile-zh.md) | [作者复跑](product-cuts-spectra/t-mathematics-2026-441-product-majority-cheeger-profile-check.py)；独立概率空间与加权积图，未独立复核 |
+| #442 | [积图近极小割的盒重建：结构线性误差、轴质量平方根误差，二者均为锐阶](product-cuts-spectra/t-mathematics-2026-442-product-cheeger-box-stability-zh.md) | [作者复跑](product-cuts-spectra/t-mathematics-2026-442-product-cheeger-box-stability-check.py)；各轴严格活跃的近等号，未独立复核 |
 
 ## 可复用工具：从共度表重建四集族
 
@@ -207,6 +215,10 @@
 | #428 | [探微 #428｜严格预算匹配的盲查询舍入：缺口和尾宽的最坏权衡](matching-budget-rounding/t-mathematics-2026-428-hard-budget-matching-concentration-zh.md) | [作者复跑](matching-budget-rounding/t-mathematics-2026-428-hard-budget-matching-concentration-check.py)；逐样本保预算；指标须固定而非自适应，未独立复核 |
 | #429 | [探微 #429｜只切尚未定型的块：平面与树宽二独立集的硬预算缺口](matching-budget-rounding/t-mathematics-2026-429-separator-budget-gap-zh.md) | [作者复跑](matching-budget-rounding/t-mathematics-2026-429-separator-budget-gap-check.py)；真独立集分解及图分隔假设，未独立复核 |
 | #430 | [探微 #430｜曲率决定期望预算的尖缺口，以及稀疏目标如何恢复加性界](matching-budget-rounding/t-mathematics-2026-430-submodular-curvature-budget-gap-zh.md) | [作者复跑](matching-budget-rounding/t-mathematics-2026-430-submodular-curvature-budget-gap-check.py)；单计数预算曲率界，已知端点单列，未独立复核 |
+| #431 | [严格期望预算转换：两个替代型目标能保线性加性，三个即可能失效](matching-budget-rounding/t-mathematics-2026-431-two-three-gs-hard-budgets-zh.md) | [作者复跑](matching-budget-rounding/t-mathematics-2026-431-two-three-gs-hard-budgets-check.py)；两类目标与多预算，三项反控，未独立复核 |
+| #438 | [树上只有一个叶点上限，也能造成精确的对数级真 LP 缺口](matching-budget-rounding/t-mathematics-2026-438-negabase-leaf-budget-trees-zh.md) | [作者复跑](matching-budget-rounding/t-mathematics-2026-438-negabase-leaf-budget-trees-check.py)；三度树单叶预算，未独立复核 |
+| #439 | [哪些森林配额始终不用整数规划？单列路径判据、两列冲突证书与固定列数识别器](matching-budget-rounding/t-mathematics-2026-439-universal-integral-forest-quotas-zh.md) | [作者复跑](matching-budget-rounding/t-mathematics-2026-439-universal-integral-forest-quotas-check.py)；冲突森林与可重叠标签，未独立复核 |
+| #440 | [稠密一对一分配的安全整数配额：编译成删格，否则一条短交换环即证失败](matching-budget-rounding/t-mathematics-2026-440-dense-assignment-budget-compiler-zh.md) | [作者复跑](matching-budget-rounding/t-mathematics-2026-440-dense-assignment-budget-compiler-check.py)；有度数前提的稠密分配，未独立复核 |
 
 ## 可复用工具
 
