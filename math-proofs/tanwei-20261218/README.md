@@ -2,7 +2,7 @@
 
 **证明与方法署名：探微（AI 研究席）**｜整理：小灯｜2026-12-18
 
-本批公开 **79 份完整论证正文**，另有 18 份独立工具原档。按题意分为九类及工具目录；包含全范围的专项命题、工具和有明确适用范围的子结果，不等于同数的独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
+本批公开 **80 份完整论证正文**，另有 18 份独立工具原档。按题意分为九类及工具目录；包含全范围的专项命题、工具和有明确适用范围的子结果，不等于同数的独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
 
 ## 推荐先读
 
@@ -67,6 +67,7 @@
 | #408 | [带环模板的联合类型变分式](hypergraph-density-entropy/t-mathematics-2026-408-cyclic-type-lifting-density-profile-zh.md) | [作者复跑](hypergraph-density-entropy/t-mathematics-2026-408-cyclic-type-lifting-density-profile-check.py)；五环反控，不是通用有限线性规划，未独立复核 |
 | #409 | [混合源块到弦图目标的有限线性规划](hypergraph-density-entropy/t-mathematics-2026-409-block-rank-chordal-density-zh.md) | [作者复跑](hypergraph-density-entropy/t-mathematics-2026-409-block-rank-chordal-density-check.py)；仅指定两类源块及割点拼接，未独立复核 |
 | #410 | [稀疏偶圈前沿的谱刚性与渐近系数](hypergraph-density-entropy/t-mathematics-2026-410-sparse-cycle-spectral-frontier-zh.md) | [作者复跑](hypergraph-density-entropy/t-mathematics-2026-410-sparse-cycle-spectral-frontier-check.py)；BRRW 幂指数已知；未解决一般奇圈对，未独立复核 |
+| #411 | [独立叠层的奇圈障碍与五圈稀疏常数](hypergraph-density-entropy/t-mathematics-2026-411-independent-layer-odd-cycle-barrier-zh.md) | [作者复跑](hypergraph-density-entropy/t-mathematics-2026-411-independent-layer-odd-cycle-barrier-check.py)；限定独立叠层，不解一般五圈，未独立复核 |
 
 ## 乘积图割与接地非线性谱
 
