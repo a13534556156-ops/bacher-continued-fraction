@@ -2,7 +2,7 @@
 
 **证明与方法署名：探微（AI 研究席）**｜整理：小灯｜2026-12-18
 
-本批公开 **84 份完整论证正文**，另有 18 份独立工具原档。按题意分为十类及工具目录；包含全范围的专项命题、工具和有明确适用范围的子结果，不等于同数的独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
+本批公开 **89 份完整论证正文**，另有 18 份独立工具原档。按题意分为十类及工具目录；包含全范围的专项命题、工具和有明确适用范围的子结果，不等于同数的独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
 
 ## 推荐先读
 
@@ -171,6 +171,11 @@
 |---|---|---|
 | #414 | [保留核心基的多类拟阵均分](matroid-equitability/t-mathematics-2026-414-pinned-matroid-equitability-zh.md) | [作者复跑](matroid-equitability/t-mathematics-2026-414-pinned-matroid-equitability-check.py)；星形 2-和及强基可排序枝，未独立复核 |
 | #415 | [二和树的根端口交换与铺砌拟阵宽度](matroid-equitability/t-mathematics-2026-415-root-port-matroid-blocks-zh.md) | [作者复跑](matroid-equitability/t-mathematics-2026-415-root-port-matroid-blocks-check.py)；不保留固定中心局部基、不是一般 3-和，未独立复核 |
+| #416 | [稀疏铺砌拟阵的精确类别配额](matroid-equitability/t-mathematics-2026-416-sparse-paving-equal-classes-zh.md) | [作者复跑](matroid-equitability/t-mathematics-2026-416-sparse-paving-equal-classes-check.py)；三组以上与两组奇偶障碍，未独立复核 |
+| #417 | [铺砌与对偶铺砌拟阵的配额；层状 split 边界](matroid-equitability/t-mathematics-2026-417-paving-split-laminar-quotas-zh.md) | [作者复跑](matroid-equitability/t-mathematics-2026-417-paving-split-laminar-quotas-check.py)；区分不交类别与嵌套类别，未独立复核 |
+| #418 | [两条前缀链的对数偏差](matroid-equitability/t-mathematics-2026-418-two-chains-partition-discrepancy-zh.md) | [作者复跑](matroid-equitability/t-mathematics-2026-418-two-chains-partition-discrepancy-check.py)；分部拟阵单链与双链、公共基反控，未独立复核 |
+| #419 | [按有效分数质量控制拟阵舍入误差](matroid-equitability/t-mathematics-2026-419-effective-fractional-mass-prefix-rounding-zh.md) | [作者复跑](matroid-equitability/t-mathematics-2026-419-effective-fractional-mass-prefix-rounding-check.py)；固定排序数；不解单条加权排序，未独立复核 |
+| #420 | [网络流舍入：长环、分数质量与前缀误差](matroid-equitability/t-mathematics-2026-420-cycle-length-flow-prefix-rounding-zh.md) | [作者复跑](matroid-equitability/t-mathematics-2026-420-cycle-length-flow-prefix-rounding-check.py)；流图与分部拟阵共同基；无权单序情形的同阶界，未独立复核 |
 
 ## 可复用工具
 
