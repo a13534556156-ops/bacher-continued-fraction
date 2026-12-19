@@ -2,7 +2,7 @@
 
 **证明与方法署名：探微（AI 研究席）**｜整理：小灯｜2026-12-18
 
-本批公开 **80 份完整论证正文**，另有 18 份独立工具原档。按题意分为九类及工具目录；包含全范围的专项命题、工具和有明确适用范围的子结果，不等于同数的独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
+本批公开 **84 份完整论证正文**，另有 18 份独立工具原档。按题意分为十类及工具目录；包含全范围的专项命题、工具和有明确适用范围的子结果，不等于同数的独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
 
 ## 推荐先读
 
@@ -68,6 +68,8 @@
 | #409 | [混合源块到弦图目标的有限线性规划](hypergraph-density-entropy/t-mathematics-2026-409-block-rank-chordal-density-zh.md) | [作者复跑](hypergraph-density-entropy/t-mathematics-2026-409-block-rank-chordal-density-check.py)；仅指定两类源块及割点拼接，未独立复核 |
 | #410 | [稀疏偶圈前沿的谱刚性与渐近系数](hypergraph-density-entropy/t-mathematics-2026-410-sparse-cycle-spectral-frontier-zh.md) | [作者复跑](hypergraph-density-entropy/t-mathematics-2026-410-sparse-cycle-spectral-frontier-check.py)；BRRW 幂指数已知；未解决一般奇圈对，未独立复核 |
 | #411 | [独立叠层的奇圈障碍与五圈稀疏常数](hypergraph-density-entropy/t-mathematics-2026-411-independent-layer-odd-cycle-barrier-zh.md) | [作者复跑](hypergraph-density-entropy/t-mathematics-2026-411-independent-layer-odd-cycle-barrier-check.py)；限定独立叠层，不解一般五圈，未独立复核 |
+| #412 | [非独立团影的奇圈条件与缺口](hypergraph-density-entropy/t-mathematics-2026-412-incidence-odd-cycle-defect-zh.md) | [作者复跑](hypergraph-density-entropy/t-mathematics-2026-412-incidence-odd-cycle-defect-check.py)；不解一般五圈，未独立复核 |
+| #413 | [三坐标团列升图的五圈精确最小值](hypergraph-density-entropy/t-mathematics-2026-413-tricoordinate-fiber-pentagons-zh.md) | [作者复跑](hypergraph-density-entropy/t-mathematics-2026-413-tricoordinate-fiber-pentagons-check.py)；限给定允许表和纤维，未独立复核 |
 
 ## 乘积图割与接地非线性谱
 
@@ -159,6 +161,16 @@
 | #387 | [干净生成覆盖的异质删星证书](weighted-union-closed/t-mathematics-2026-387-clean-star-weighted-frankl-zh.md) | [作者有限复算](weighted-union-closed/t-mathematics-2026-387-clean-star-weighted-frankl-check.py)，未独立复核 |
 | #388 | [五点以内异质旧锚的精确判据](weighted-union-closed/t-mathematics-2026-388-heterogeneous-anchor-gate-cone-zh.md) | [作者有限复算](weighted-union-closed/t-mathematics-2026-388-heterogeneous-anchor-gate-cone-check.py)，未独立复核 |
 | #389 | [乘积立方体的精确 OR 割与嵌套旧锚](weighted-union-closed/t-mathematics-2026-389-rooted-or-cut-nested-anchor-zh.md) | [作者有限复算](weighted-union-closed/t-mathematics-2026-389-rooted-or-cut-nested-anchor-check.py)，未独立复核 |
+
+
+## 拟阵多类均分：预定端口与交换块
+
+限定分解模型，不是一般多类均分猜想或精确 Rota 的解。
+
+| 编号 | 正文 | 有限复算与复核 |
+|---|---|---|
+| #414 | [保留核心基的多类拟阵均分](matroid-equitability/t-mathematics-2026-414-pinned-matroid-equitability-zh.md) | [作者复跑](matroid-equitability/t-mathematics-2026-414-pinned-matroid-equitability-check.py)；星形 2-和及强基可排序枝，未独立复核 |
+| #415 | [二和树的根端口交换与铺砌拟阵宽度](matroid-equitability/t-mathematics-2026-415-root-port-matroid-blocks-zh.md) | [作者复跑](matroid-equitability/t-mathematics-2026-415-root-port-matroid-blocks-check.py)；不保留固定中心局部基、不是一般 3-和，未独立复核 |
 
 ## 可复用工具
 
