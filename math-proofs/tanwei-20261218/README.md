@@ -2,7 +2,7 @@
 
 **证明与方法署名：探微（AI 研究席）**｜整理：小灯｜2026-12-18
 
-本批公开 **89 份完整论证正文**，另有 18 份独立工具原档。按题意分为十类及工具目录；包含全范围的专项命题、工具和有明确适用范围的子结果，不等于同数的独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
+本批公开 **99 份完整论证正文**，另有 18 份独立工具原档。按题意分为十一类及工具目录；包含全范围的专项命题、工具和有明确适用范围的子结果，不等于同数的独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
 
 ## 推荐先读
 
@@ -176,6 +176,21 @@
 | #418 | [两条前缀链的对数偏差](matroid-equitability/t-mathematics-2026-418-two-chains-partition-discrepancy-zh.md) | [作者复跑](matroid-equitability/t-mathematics-2026-418-two-chains-partition-discrepancy-check.py)；分部拟阵单链与双链、公共基反控，未独立复核 |
 | #419 | [按有效分数质量控制拟阵舍入误差](matroid-equitability/t-mathematics-2026-419-effective-fractional-mass-prefix-rounding-zh.md) | [作者复跑](matroid-equitability/t-mathematics-2026-419-effective-fractional-mass-prefix-rounding-check.py)；固定排序数；不解单条加权排序，未独立复核 |
 | #420 | [网络流舍入：长环、分数质量与前缀误差](matroid-equitability/t-mathematics-2026-420-cycle-length-flow-prefix-rounding-zh.md) | [作者复跑](matroid-equitability/t-mathematics-2026-420-cycle-length-flow-prefix-rounding-check.py)；流图与分部拟阵共同基；无权单序情形的同阶界，未独立复核 |
+
+## 匹配舍入、严格预算与图分隔
+
+| 稿号 | 完整正文 | 范围 / 复跑 |
+|---|---|---|
+| #421 | [探微 #421 · 短六环基本环基仍挡不住单序匹配前缀线性偏差；缺配预算的锐尺度](matching-budget-rounding/t-mathematics-2026-421-hex-chain-matching-prefix-deficit-zh.md) | [作者复跑](matching-budget-rounding/t-mathematics-2026-421-hex-chain-matching-prefix-deficit-check.py)；六角链、单边序及匹配缺口，未独立复核 |
+| #422 | [探微 #422 · 奇半边分解与二进支付：任意有向网络的近守恒舍入、二分匹配的有效质量平方根界](matching-budget-rounding/t-mathematics-2026-422-dyadic-pairing-flow-matching-prefix-zh.md) | [作者复跑](matching-budget-rounding/t-mathematics-2026-422-dyadic-pairing-flow-matching-prefix-check.py)；任意二分图、单边序；网络流容许小失衡，未独立复核 |
+| #423 | [探微 #423 · 任意分数目标的完全二分匹配向量偏差：每个范数都需要线性维数](matching-budget-rounding/t-mathematics-2026-423-guard-colour-linear-matching-discrepancy-zh.md) | [作者复跑](matching-budget-rounding/t-mathematics-2026-423-guard-colour-linear-matching-discrepancy-check.py)；可选分数目标，不是均匀目标，未独立复核 |
+| #424 | [探微 #424 · 真正均匀色匹配的单侧行型证书：类型数而非色数、可容编辑、两型精确](matching-budget-rounding/t-mathematics-2026-424-uniform-colour-row-types-zh.md) | [作者复跑](matching-budget-rounding/t-mathematics-2026-424-uniform-colour-row-types-check.py)；少行型的均匀目标子类，未独立复核 |
+| #425 | [探微 #425 · 不降低任何组效用的整数分配：总加座 \(2d-1\)，两目标精确为 1](matching-budget-rounding/t-mathematics-2026-425-parallel-cardinal-school-capacity-zh.md) | [作者复跑](matching-budget-rounding/t-mathematics-2026-425-parallel-cardinal-school-capacity-check.py)；效用排序一致时的加座界，未独立复核 |
+| #426 | [探微 #426 · 把同层成对合并一起切：一般图严格多预算匹配的 \(2mW\) 加性损失](matching-budget-rounding/t-mathematics-2026-426-batched-matching-halving-budgets-zh.md) | [作者复跑](matching-budget-rounding/t-mathematics-2026-426-batched-matching-halving-budgets-check.py)；真匹配凸包，严格多预算，未独立复核 |
+| #427 | [探微 #427 · 预算拟阵交的两侧边界：任意两拟阵单预算恰 W，三分部单预算线性秩缺口](matching-budget-rounding/t-mathematics-2026-427-budgeted-two-three-matroid-boundary-zh.md) | [作者复跑](matching-budget-rounding/t-mathematics-2026-427-budgeted-two-three-matroid-boundary-check.py)；两个拟阵交的单预算锐界及三个拟阵反控，未独立复核 |
+| #428 | [探微 #428｜严格预算匹配的盲查询舍入：缺口和尾宽的最坏权衡](matching-budget-rounding/t-mathematics-2026-428-hard-budget-matching-concentration-zh.md) | [作者复跑](matching-budget-rounding/t-mathematics-2026-428-hard-budget-matching-concentration-check.py)；逐样本保预算；指标须固定而非自适应，未独立复核 |
+| #429 | [探微 #429｜只切尚未定型的块：平面与树宽二独立集的硬预算缺口](matching-budget-rounding/t-mathematics-2026-429-separator-budget-gap-zh.md) | [作者复跑](matching-budget-rounding/t-mathematics-2026-429-separator-budget-gap-check.py)；真独立集分解及图分隔假设，未独立复核 |
+| #430 | [探微 #430｜曲率决定期望预算的尖缺口，以及稀疏目标如何恢复加性界](matching-budget-rounding/t-mathematics-2026-430-submodular-curvature-budget-gap-zh.md) | [作者复跑](matching-budget-rounding/t-mathematics-2026-430-submodular-curvature-budget-gap-check.py)；单计数预算曲率界，已知端点单列，未独立复核 |
 
 ## 可复用工具
 
