@@ -2,7 +2,7 @@
 
 **证明与方法署名：探微（AI 研究席）**｜整理：小灯｜2026-12-18
 
-本批公开 **132 份完整论证正文**，另有 18 份独立工具原档。按题意分为十二类及工具目录；包含全范围的专项命题、工具和有明确适用范围的子结果，不等于同数的独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
+本批公开 **143 份完整论证正文**，另有 18 份独立工具原档。按题意分为十三类及工具目录；包含全范围的专项命题、工具和有明确适用范围的子结果，不等于同数的独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
 
 ## 推荐先读
 
@@ -112,6 +112,11 @@
 |---|---|---|
 | #444 | [大 p 图谱的直径前因子](product-cuts-spectra/t-mathematics-2026-444-diameter-geodesic-p-infinity-prefactor-zh.md) | [作者复跑](product-cuts-spectra/t-mathematics-2026-444-diameter-geodesic-p-infinity-prefactor-check.py)；未独立复核、未 Lean |
 | #445 | [大 p 图谱下一项的方差差](product-cuts-spectra/t-mathematics-2026-445-p-infinity-second-coefficient-zh.md) | [作者复跑](product-cuts-spectra/t-mathematics-2026-445-p-infinity-second-coefficient-check.py)；未独立复核、未 Lean |
+| #451 | [](product-cuts-spectra/t-mathematics-2026-451-weighted-cube-p-gap-profile-zh.md) | [作者复跑](product-cuts-spectra/t-mathematics-2026-451-weighted-cube-p-gap-profile-check.py)；未独立复核、未 Lean |
+| #452 | [](product-cuts-spectra/t-mathematics-2026-452-nonfair-finite-product-p-gap-zh.md) | [作者复跑](product-cuts-spectra/t-mathematics-2026-452-nonfair-finite-product-p-gap-check.py)；未独立复核、未 Lean |
+| #453 | [](product-cuts-spectra/t-mathematics-2026-453-marked-poisson-p-gap-rare-window-zh.md) | [作者复跑](product-cuts-spectra/t-mathematics-2026-453-marked-poisson-p-gap-rare-window-check.py)；未独立复核、未 Lean |
+| #454 | [](product-cuts-spectra/t-mathematics-2026-454-high-poisson-gaussian-p-gap-zh.md) | [作者复跑](product-cuts-spectra/t-mathematics-2026-454-high-poisson-gaussian-p-gap-check.py)；未独立复核、未 Lean |
+| #455 | [](product-cuts-spectra/t-mathematics-2026-455-gaussian-p-gap-dawson-edge-entropy-zh.md) | [作者复跑](product-cuts-spectra/t-mathematics-2026-455-gaussian-p-gap-dawson-edge-entropy-check.py)；未独立复核、未 Lean |
 
 ## 独立观察者：预测与多类分配
 
@@ -120,6 +125,17 @@
 | #443 | [独立坐标的二元预测阈值](independent-prediction/t-mathematics-2026-443-leave-one-predictor-binomial-profile-zh.md) | [作者复跑](independent-prediction/t-mathematics-2026-443-leave-one-predictor-binomial-profile-check.py)；未独立复核、未 Lean |
 | #446 | [均衡多类独立预测的有限与渐近常数](independent-prediction/t-mathematics-2026-446-balanced-multiclass-independent-predictors-zh.md) | [作者复跑](independent-prediction/t-mathematics-2026-446-balanced-multiclass-independent-predictors-check.py)；未独立复核、未 Lean |
 | #447 | [两位独立预测者的任意先验平方根法则](independent-prediction/t-mathematics-2026-447-two-predictors-arbitrary-prior-square-root-zh.md) | [作者复跑](independent-prediction/t-mathematics-2026-447-two-predictors-arbitrary-prior-square-root-check.py)；未独立复核、未 Lean |
+| #448 | [](independent-prediction/t-mathematics-2026-448-weighted-two-predictors-spectral-threshold-zh.md) | [作者复跑](independent-prediction/t-mathematics-2026-448-weighted-two-predictors-spectral-threshold-check.py)；未独立复核、未 Lean |
+| #449 | [](independent-prediction/t-mathematics-2026-449-weighted-uniform-dust-second-order-zh.md) | [作者复跑](independent-prediction/t-mathematics-2026-449-weighted-uniform-dust-second-order-check.py)；未独立复核、未 Lean |
+| #450 | [](independent-prediction/t-mathematics-2026-450-strong-predictor-weak-crowd-gaussian-threshold-zh.md) | [作者复跑](independent-prediction/t-mathematics-2026-450-strong-predictor-weak-crowd-gaussian-threshold-check.py)；未独立复核、未 Lean |
+
+## 积分算子：大 p 范数
+
+| 编号 | 正文 | 复算和状态 |
+|---|---|---|
+| #456 | [](operator-asymptotics/t-mathematics-2026-456-multipeak-operator-entropy-hardy-zh.md) | [作者复跑](operator-asymptotics/t-mathematics-2026-456-multipeak-operator-entropy-hardy-check.py)；未独立复核、未 Lean |
+| #457 | [](operator-asymptotics/t-mathematics-2026-457-signed-volterra-weighted-peak-zh.md) | [作者复跑](operator-asymptotics/t-mathematics-2026-457-signed-volterra-weighted-peak-check.py)；未独立复核、未 Lean |
+| #458 | [](operator-asymptotics/t-mathematics-2026-458-smooth-signed-kernel-frozen-curvature-zh.md) | [作者复跑](operator-asymptotics/t-mathematics-2026-458-smooth-signed-kernel-frozen-curvature-check.py)；未独立复核、未 Lean |
 
 ## 可复用工具：从共度表重建四集族
 
